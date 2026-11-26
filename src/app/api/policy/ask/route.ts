@@ -1,11 +1,11 @@
-import { errorResponse, getClient, MODEL, pdfDocument } from "@/lib/ai";
+import { authorize, errorResponse, MODEL, pdfDocument } from "@/lib/ai";
 import type { CitedAnswerPart } from "@/lib/types";
 
 export const maxDuration = 120;
 
 export async function POST(req: Request) {
   try {
-    const anthropic = getClient(); // fails fast with a clear message if the key is missing
+    const anthropic = authorize(req); // checks the access code and the API key first
     const { pdfBase64, fileName, question } = (await req.json()) as {
       pdfBase64: string;
       fileName: string;

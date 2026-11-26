@@ -9,7 +9,8 @@ Insurance advisors (*mediadores de seguros*) lose hours every month preparing re
 1. **Renewal radar** — upload the portfolio export (Excel/CSV, one row per policy). The app lists renewals in the next 30/60/90 days, ranked by **churn risk** with the reasons shown (premium increase, claims, single-policy client, tenure, signals in the advisor's notes). The file is parsed in the browser; the portfolio is not uploaded to a server.
 2. **Client messages** — for any renewal, Claude drafts a WhatsApp message, email or call script in European Portuguese, using the client's real data and risk factors. One click opens WhatsApp or the email client.
 3. **Policy reader** — upload a policy PDF to get a plain-language summary (coverages, insured amounts, deductibles, key exclusions, points of attention), ask questions answered **with the cited clause and page**, and compare the current policy with the renewal proposal.
-4. **Before / after** — the dashboard estimates hours saved per period (assumptions editable on screen); each AI action shows how long it took.
+4. **Daily follow-up** — mark each renewal as *Por contactar → Contactado → Renovado / Perdido* (saved in the browser); sending or copying a message marks it as contacted automatically, and the dashboard shows progress and retention.
+5. **Before / after** — the dashboard estimates hours saved per period (assumptions editable on screen); each AI action shows how long it took.
 
 ## Getting started
 
@@ -60,7 +61,9 @@ src/
 
 ## Deploy
 
-Deploy on [Vercel](https://vercel.com): import the GitHub repository and set `ANTHROPIC_API_KEY` in *Project → Settings → Environment Variables*. Set a monthly spend limit in the Anthropic console before sharing a public link.
+Deploy on [Vercel](https://vercel.com): import the GitHub repository and set `ANTHROPIC_API_KEY` in *Project → Settings → Environment Variables*.
+
+On a public link, also set `ACCESS_CODE`: the AI features then ask visitors for that code once (the rest of the app stays open), so nobody else spends your API credit. Set a monthly spend limit in the Anthropic console as well.
 
 ## License
 

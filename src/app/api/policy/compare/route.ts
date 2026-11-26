@@ -1,4 +1,4 @@
-import { errorResponse, getClient, MODEL, parseJsonResponse, pdfDocument } from "@/lib/ai";
+import { authorize, errorResponse, MODEL, parseJsonResponse, pdfDocument } from "@/lib/ai";
 import type { PolicyComparison } from "@/lib/types";
 
 export const maxDuration = 120;
@@ -30,7 +30,7 @@ const SCHEMA = {
 
 export async function POST(req: Request) {
   try {
-    const anthropic = getClient(); // fails fast with a clear message if the key is missing
+    const anthropic = authorize(req); // checks the access code and the API key first
     const { current, proposal } = (await req.json()) as {
       current: { pdfBase64: string; fileName: string };
       proposal: { pdfBase64: string; fileName: string };

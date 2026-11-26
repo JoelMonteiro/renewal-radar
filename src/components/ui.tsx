@@ -56,10 +56,11 @@ export function Button({
   );
 }
 
-export function LinkButton({ href, children, newTab }: { href: string; children: ReactNode; newTab?: boolean }) {
+export function LinkButton({ href, children, newTab, onClick }: { href: string; children: ReactNode; newTab?: boolean; onClick?: () => void }) {
   return (
     <a
       href={href}
+      onClick={onClick}
       {...(newTab ? { target: "_blank", rel: "noreferrer" } : {})}
       className="inline-flex items-center justify-center gap-2 rounded-lg bg-teal-600 px-3 py-2 text-sm font-medium text-white transition hover:bg-teal-700"
     >

@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { formatDate, formatDays, formatEur, formatPct } from "@/lib/format";
+import { STATUSES, STATUS_STYLES, type RenewalStatus } from "@/lib/status";
 import type { Client, RenewalItem } from "@/lib/types";
 import { MessageComposer } from "./MessageComposer";
 import { PolicyReader } from "./PolicyReader";
@@ -12,6 +13,8 @@ export function ClientPanel({
   item,
   allItems,
   advisorName,
+  status,
+  onStatusChange,
   onSelectPolicy,
   onClose,
 }: {
@@ -19,6 +22,8 @@ export function ClientPanel({
   item: RenewalItem;
   allItems: RenewalItem[];
   advisorName: string;
+  status: RenewalStatus;
+  onStatusChange: (status: RenewalStatus) => void;
   onSelectPolicy: (policyNumber: string) => void;
   onClose: () => void;
 }) {
@@ -40,18 +45,38 @@ export function ClientPanel({
         onClick={(e) => e.stopPropagation()}
         aria-label={`Ficha de ${client.name}`}
       >
-        <header className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-slate-200 bg-white px-6 py-4">
+        <header className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-slate-200 bg-white px-4 py-3 sm:px-6 sm:py-4">
           <div>
             <p className="text-xs uppercase tracking-wide text-slate-500">{client.type} · {client.id}</p>
             <h2 className="text-xl font-semibold text-slate-900">{client.name}</h2>
-            <p className="text-sm text-slate-600">
+            <p className="break-all text-sm text-slate-600 sm:break-normal">
               {client.phone} · {client.email} · prefere <strong>{client.preferredChannel}</strong>
             </p>
           </div>
           <button onClick={onClose} className="rounded-lg p-2 text-slate-500 hover:bg-slate-100" aria-label="Fechar">✕</button>
         </header>
 
-        <div className="space-y-6 p-6">
+        <div className="space-y-6 p-4 sm:p-6">
+          <section className="rounded-xl border border-slate-200 bg-white p-3">
+            <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">
+              Estado desta renovação · {p.branch}
+            </p>
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+              {STATUSES.map((st) => (
+                <button
+                  key={st}
+                  onClick={() => onStatusChange(st)}
+                  className={cn(
+                    "rounded-lg px-2 py-1.5 text-sm font-medium ring-1 transition",
+                    status === st ? STATUS_STYLES[st] + " ring-2" : "bg-white text-slate-500 ring-slate-200 hover:bg-slate-50",
+                  )}
+                >
+                  {st}
+                </button>
+              ))}
+            </div>
+          </section>
+
           <section>
             <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide text-slate-500">Apólices do cliente</h3>
             <div className="space-y-2">
@@ -60,7 +85,7 @@ export function ClientPanel({
                   key={ci.policy.policyNumber}
                   onClick={() => onSelectPolicy(ci.policy.policyNumber)}
                   className={cn(
-                    "flex w-full items-center justify-between gap-3 rounded-lg border bg-white px-4 py-2 text-left text-sm transition",
+                    "flex w-full flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-lg border bg-white px-4 py-2 text-left text-sm transition",
                     ci.policy.policyNumber === p.policyNumber ? "border-teal-500 ring-1 ring-teal-500" : "border-slate-200 hover:border-slate-300",
                   )}
                 >
@@ -130,7 +155,13 @@ export function ClientPanel({
 
           <section className="rounded-xl border border-slate-200 bg-white p-4">
             <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-500">Contactar o cliente</h3>
-            <MessageComposer key={p.policyNumber} client={client} item={item} advisorName={advisorName} />
+            <MessageComposer
+              key={p.policyNumber}
+              client={client}
+              item={item}
+              advisorName={advisorName}
+              onContacted={() => status === "Por contactar" && onStatusChange("Contactado")}
+            />
           </section>
 
           <section className="rounded-xl border border-slate-200 bg-white p-4">

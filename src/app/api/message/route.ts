@@ -1,4 +1,4 @@
-import { errorResponse, getClient, MODEL, parseJsonResponse } from "@/lib/ai";
+import { authorize, errorResponse, MODEL, parseJsonResponse } from "@/lib/ai";
 
 export const maxDuration = 60;
 
@@ -37,7 +37,7 @@ Regras:
 
 export async function POST(req: Request) {
   try {
-    const anthropic = getClient(); // fails fast with a clear message if the key is missing
+    const anthropic = authorize(req); // checks the access code and the API key first
     const body = (await req.json()) as MessageRequest;
     const r = body.renewal;
     const facts = [

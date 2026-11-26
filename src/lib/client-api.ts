@@ -1,13 +1,48 @@
 /** Small browser-side helpers to call our API routes. */
 import { MAX_PDF_BYTES } from "./limits";
 
-export async function postJson<T>(url: string, body: unknown): Promise<T> {
-  const res = await fetch(url, {
+const ACCESS_CODE_KEY = "rr.accessCode";
+
+function readAccessCode(): string {
+  try {
+    return window.localStorage.getItem(ACCESS_CODE_KEY) ?? "";
+  } catch {
+    return "";
+  }
+}
+
+function saveAccessCode(code: string) {
+  try {
+    window.localStorage.setItem(ACCESS_CODE_KEY, code);
+  } catch {
+    /* storage unavailable: the code is asked again next time */
+  }
+}
+
+async function send(url: string, body: unknown, accessCode: string): Promise<Response> {
+  return fetch(url, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", "x-access-code": accessCode },
     body: JSON.stringify(body),
   });
-  const data = await res.json().catch(() => ({ error: `Erro ${res.status}` }));
+}
+
+/**
+ * POSTs JSON to one of our API routes. If the deployment is protected by an access code,
+ * asks for it once (then remembers it in this browser) and retries.
+ */
+export async function postJson<T>(url: string, body: unknown): Promise<T> {
+  let res = await send(url, body, readAccessCode());
+  let data = await res.json().catch(() => ({ error: `Erro ${res.status}` }));
+
+  if (res.status === 401 && data.code === "ACCESS_CODE_REQUIRED") {
+    const code = window.prompt("Esta demo está protegida. Introduza o código de acesso:")?.trim();
+    if (!code) throw new Error("É preciso o código de acesso para usar as funcionalidades de IA.");
+    res = await send(url, body, code);
+    data = await res.json().catch(() => ({ error: `Erro ${res.status}` }));
+    if (res.ok) saveAccessCode(code);
+  }
+
   if (!res.ok) throw new Error(data.error ?? `Erro ${res.status}`);
   return data as T;
 }

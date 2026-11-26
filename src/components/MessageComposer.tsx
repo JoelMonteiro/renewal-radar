@@ -12,7 +12,18 @@ interface Draft {
   rationale: string;
 }
 
-export function MessageComposer({ client, item, advisorName }: { client: Client; item: RenewalItem; advisorName: string }) {
+export function MessageComposer({
+  client,
+  item,
+  advisorName,
+  onContacted,
+}: {
+  client: Client;
+  item: RenewalItem;
+  advisorName: string;
+  /** Called when the advisor sends or copies the message (marks the renewal as contacted). */
+  onContacted?: () => void;
+}) {
   const [channel, setChannel] = useState<Channel>(client.preferredChannel);
   const [tone, setTone] = useState<"próximo" | "formal">(client.type === "Empresa" ? "formal" : "próximo");
   const [draft, setDraft] = useState<Draft | null>(null);
@@ -108,16 +119,17 @@ export function MessageComposer({ client, item, advisorName }: { client: Client;
           </p>
           <div className="flex flex-wrap gap-2">
             {channel === "WhatsApp" && client.phone && (
-              <LinkButton href={whatsappLink(client.phone, draft.message)} newTab>Abrir no WhatsApp</LinkButton>
+              <LinkButton href={whatsappLink(client.phone, draft.message)} newTab onClick={onContacted}>Abrir no WhatsApp</LinkButton>
             )}
             {channel === "Email" && client.email && (
-              <LinkButton href={mailtoLink(client.email, draft.subject, draft.message)}>Abrir no email</LinkButton>
+              <LinkButton href={mailtoLink(client.email, draft.subject, draft.message)} onClick={onContacted}>Abrir no email</LinkButton>
             )}
             <Button
               variant="secondary"
               onClick={async () => {
                 await navigator.clipboard.writeText(channel === "Email" ? `${draft.subject}\n\n${draft.message}` : draft.message);
                 setCopied(true);
+                onContacted?.();
               }}
             >
               {copied ? "✓ Copiado" : "Copiar"}

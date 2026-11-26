@@ -1,4 +1,5 @@
 import "server-only";
+import { createHash, timingSafeEqual } from "node:crypto";
 import Anthropic from "@anthropic-ai/sdk";
 import { MAX_PDF_BYTES } from "./limits";
 
@@ -18,9 +19,37 @@ export function getClient(): Anthropic {
   return client;
 }
 
+export class AccessDeniedError extends Error {
+  constructor() {
+    super("Código de acesso em falta ou inválido.");
+  }
+}
+
+const sha256 = (s: string) => createHash("sha256").update(s).digest();
+
+/**
+ * When ACCESS_CODE is set (e.g. on a public deployment), every AI call must send it
+ * in the "x-access-code" header. Protects the API credit from anyone who finds the link.
+ */
+export function checkAccess(req: Request): void {
+  const expected = process.env.ACCESS_CODE;
+  if (!expected) return; // no code configured: open (local development)
+  const given = req.headers.get("x-access-code") ?? "";
+  if (!timingSafeEqual(sha256(given), sha256(expected))) throw new AccessDeniedError();
+}
+
+/** Validates access and returns the API client. Call first in every AI route. */
+export function authorize(req: Request): Anthropic {
+  checkAccess(req);
+  return getClient();
+}
+
 /** Turns any error into a JSON response the UI can show in Portuguese. */
 export function errorResponse(err: unknown): Response {
   console.error(err);
+  if (err instanceof AccessDeniedError) {
+    return Response.json({ error: err.message, code: "ACCESS_CODE_REQUIRED" }, { status: 401 });
+  }
   if (err instanceof MissingApiKeyError) {
     return Response.json({ error: err.message }, { status: 500 });
   }
