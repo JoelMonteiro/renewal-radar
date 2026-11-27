@@ -40,7 +40,8 @@ export async function postJson<T>(url: string, body: unknown): Promise<T> {
     if (!code) throw new Error("É preciso o código de acesso para usar as funcionalidades de IA.");
     res = await send(url, body, code);
     data = await res.json().catch(() => ({ error: `Erro ${res.status}` }));
-    if (res.ok) saveAccessCode(code);
+    // Remember the code as soon as the server accepts it, even if the AI call itself fails.
+    if (data.code !== "ACCESS_CODE_REQUIRED") saveAccessCode(code);
   }
 
   if (!res.ok) throw new Error(data.error ?? `Erro ${res.status}`);

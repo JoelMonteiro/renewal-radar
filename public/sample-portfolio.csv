@@ -1,303 +1,303 @@
-﻿Nº Apólice;ID Cliente;Cliente;Tipo Cliente;Telefone;Email;Canal Preferido;Ramo;Seguradora;Prémio Atual (€);Prémio Renovação (€);Fracionamento;Data Renovação;Cliente Desde;Sinistros 12M;Notas
-AL-26000001;C0001;Susana Pereira Correia;Particular;+351 931 843 779;susana.correia45@exemplo.pt;Email;Vida Crédito Habitação;Allianz;647,37;679,74;Anual;12/12/2026;30/03/2012;1;Pediu para comparar com seguro online
-ZU-26000002;C0002;Hugo Lopes Mendes;Particular;+351 939 820 969;hugo.mendes12@exemplo.pt;WhatsApp;Automóvel;Zurich;427,32;517,06;Mensal;09/12/2026;08/08/2019;1;Mudou de casa recentemente
-AL-27000003;C0003;João Oliveira Vieira;Particular;+351 924 316 722;joao.vieira62@exemplo.pt;Telefone;Automóvel;Allianz;392,55;427,88;Semestral;21/02/2027;22/03/2016;0;
-AL-27000004;C0003;João Oliveira Vieira;Particular;+351 924 316 722;joao.vieira62@exemplo.pt;Telefone;Multirriscos Habitação;Allianz;269,93;286,13;Mensal;23/02/2027;22/03/2016;0;
-AL-27000005;C0003;João Oliveira Vieira;Particular;+351 924 316 722;joao.vieira62@exemplo.pt;Telefone;Vida Crédito Habitação;Allianz;481,86;481,86;Mensal;10/02/2027;22/03/2016;0;
-GE-26000006;C0004;Luís Mendes Lopes;Particular;+351 933 133 417;luis.lopes60@exemplo.pt;Email;Automóvel;Generali Tranquilidade;372,34;383,51;Anual;02/12/2026;07/04/2019;0;
-LU-27000007;C0005;Mariana Monteiro Ribeiro;Particular;+351 963 655 500;mariana.ribeiro64@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;455,36;455,36;Anual;08/01/2027;25/01/2013;0;
-FI-27000008;C0006;Helena Ferreira Lopes;Particular;+351 930 475 934;helena.lopes83@exemplo.pt;WhatsApp;Automóvel;Fidelidade;603,02;603,02;Trimestral;03/02/2027;18/01/2017;0;
-FI-26000009;C0006;Helena Ferreira Lopes;Particular;+351 930 475 934;helena.lopes83@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;219,89;219,89;Trimestral;02/12/2026;18/01/2017;0;
-AG-27000010;C0006;Helena Ferreira Lopes;Particular;+351 930 475 934;helena.lopes83@exemplo.pt;WhatsApp;Vida Crédito Habitação;Ageas Seguros;870,56;870,56;Anual;20/02/2027;18/01/2017;0;
-FI-26000011;C0007;Talho Moderno Pereira Unipessoal Lda.;Empresa;+351 932 329 963;geral@talhomoderno7.exemplo.pt;WhatsApp;Frota Automóvel;Fidelidade;5626,38;5626,38;Anual;14/11/2026;23/09/2024;0;
-FI-27000012;C0007;Talho Moderno Pereira Unipessoal Lda.;Empresa;+351 932 329 963;geral@talhomoderno7.exemplo.pt;WhatsApp;Multirriscos Comercial;Fidelidade;1174,52;1174,52;Semestral;17/02/2027;23/09/2024;0;
-GE-26000013;C0008;Carla Vieira Gonçalves;Particular;+351 938 811 830;carla.goncalves85@exemplo.pt;WhatsApp;Animais de Companhia;Generali Tranquilidade;243,81;251,12;Anual;19/12/2026;13/08/2016;0;
-GE-26000014;C0008;Carla Vieira Gonçalves;Particular;+351 938 811 830;carla.goncalves85@exemplo.pt;WhatsApp;Multirriscos Habitação;Generali Tranquilidade;378,09;393,21;Anual;19/11/2026;13/08/2016;0;
-GE-27000015;C0008;Carla Vieira Gonçalves;Particular;+351 938 811 830;carla.goncalves85@exemplo.pt;WhatsApp;Vida Crédito Habitação;Generali Tranquilidade;352,90;352,90;Anual;16/01/2027;13/08/2016;0;
-UN-27000016;C0009;Talho Moderno Simões Lda.;Empresa;+351 930 488 692;geral@talhomoderno9.exemplo.pt;Email;Acidentes de Trabalho;Una Seguros;1721,80;1980,07;Mensal;07/04/2027;29/09/2021;1;
-UN-27000017;C0009;Talho Moderno Simões Lda.;Empresa;+351 930 488 692;geral@talhomoderno9.exemplo.pt;Email;Multirriscos Comercial;Una Seguros;552,96;586,14;Trimestral;05/01/2027;29/09/2021;1;
-FI-27000018;C0010;Padaria Estrela Marques Unipessoal Lda.;Empresa;+351 963 283 122;geral@padariaestrela10.exemplo.pt;Email;Responsabilidade Civil;Fidelidade;730,29;752,20;Mensal;13/02/2027;16/02/2016;0;
-FI-27000019;C0010;Padaria Estrela Marques Unipessoal Lda.;Empresa;+351 963 283 122;geral@padariaestrela10.exemplo.pt;Email;Acidentes de Trabalho;Fidelidade;3065,26;3157,22;Anual;19/01/2027;16/02/2016;0;
-AG-26000020;C0011;Isabel Nunes Silva;Particular;+351 934 329 131;isabel.silva62@exemplo.pt;Email;Acidentes Pessoais;Ageas Seguros;182,72;191,86;Anual;30/11/2026;05/03/2022;0;Muito satisfeito com o atendimento
-AG-27000021;C0012;Cláudia Carvalho Ramos;Particular;+351 937 105 933;claudia.ramos86@exemplo.pt;Telefone;Saúde;Ageas Seguros;1305,88;1540,94;Semestral;27/05/2027;01/07/2022;0;
-ZU-27000022;C0013;Mariana Soares Ramos;Particular;+351 964 509 803;mariana.ramos24@exemplo.pt;WhatsApp;Automóvel;Zurich;479,13;608,50;Anual;28/04/2027;08/05/2025;2;Perguntou se havia opções mais baratas
-AL-26000023;C0014;António Rodrigues Silva;Particular;+351 965 183 264;antonio.silva57@exemplo.pt;Telefone;Automóvel;Allianz;501,21;541,31;Anual;27/11/2026;25/06/2015;0;
-AL-27000024;C0015;Cláudia Monteiro Oliveira;Particular;+351 936 995 302;claudia.oliveira78@exemplo.pt;Email;Automóvel;Allianz;575,89;679,55;Trimestral;06/06/2027;05/11/2016;1;Mudou de casa recentemente
-ZU-27000025;C0015;Cláudia Monteiro Oliveira;Particular;+351 936 995 302;claudia.oliveira78@exemplo.pt;Email;Animais de Companhia;Zurich;98,83;98,83;Anual;06/02/2027;05/11/2016;0;
-ZU-27000026;C0015;Cláudia Monteiro Oliveira;Particular;+351 936 995 302;claudia.oliveira78@exemplo.pt;Email;Multirriscos Habitação;Zurich;298,47;310,41;Anual;28/01/2027;05/11/2016;3;
-GE-27000027;C0016;Transportes Norte Alves Lda.;Empresa;+351 917 150 786;geral@transportesnorte16.exemplo.pt;Email;Multirriscos Comercial;Generali Tranquilidade;2597,83;2675,76;Semestral;24/03/2027;20/07/2025;0;
-ZU-26000028;C0017;Cláudia Almeida Cruz;Particular;+351 939 176 744;claudia.cruz9@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;231,24;242,80;Mensal;23/11/2026;22/11/2013;0;
-FI-27000029;C0017;Cláudia Almeida Cruz;Particular;+351 939 176 744;claudia.cruz9@exemplo.pt;WhatsApp;Saúde;Fidelidade;1117,87;1330,27;Anual;02/06/2027;22/11/2013;0;
-FI-27000030;C0018;Gonçalo Pereira Vieira;Particular;+351 938 232 288;goncalo.vieira27@exemplo.pt;WhatsApp;Animais de Companhia;Fidelidade;152,31;161,45;Mensal;27/02/2027;04/09/2020;0;Mudou de casa recentemente
-AL-26000031;C0019;Rui Pereira Marques;Particular;+351 910 523 809;rui.marques84@exemplo.pt;Email;Automóvel;Allianz;651,21;664,23;Anual;25/12/2026;12/01/2020;0;Insatisfeito com a oficina convencionada
-CA-26000032;C0019;Rui Pereira Marques;Particular;+351 910 523 809;rui.marques84@exemplo.pt;Email;Multirriscos Habitação;Caravela;285,77;294,34;Mensal;25/11/2026;12/01/2020;0;
-CA-27000033;C0019;Rui Pereira Marques;Particular;+351 910 523 809;rui.marques84@exemplo.pt;Email;Saúde;Caravela;944,41;944,41;Semestral;25/05/2027;12/01/2020;0;
-CA-27000034;C0020;Ana Alves Soares;Particular;+351 918 643 428;ana.soares95@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;357,85;379,32;Anual;21/02/2027;27/05/2019;0;
-ZU-27000035;C0021;Paulo Soares Almeida;Particular;+351 930 660 823;paulo.almeida56@exemplo.pt;Email;Automóvel;Zurich;278,84;292,78;Anual;11/06/2027;13/03/2018;0;
-ZU-27000036;C0021;Paulo Soares Almeida;Particular;+351 930 660 823;paulo.almeida56@exemplo.pt;Email;Multirriscos Habitação;Zurich;159,98;166,38;Anual;27/04/2027;13/03/2018;0;
-CA-27000037;C0022;Café Central Gomes S.A.;Empresa;+351 927 132 283;geral@cafecentral22.exemplo.pt;Telefone;Frota Automóvel;Caravela;3127,63;3440,39;Semestral;29/01/2027;21/08/2015;0;Perguntou se havia opções mais baratas
-ZU-26000038;C0022;Café Central Gomes S.A.;Empresa;+351 927 132 283;geral@cafecentral22.exemplo.pt;Telefone;Responsabilidade Civil;Zurich;215,27;226,03;Anual;12/12/2026;21/08/2015;1;
-AL-27000039;C0022;Café Central Gomes S.A.;Empresa;+351 927 132 283;geral@cafecentral22.exemplo.pt;Telefone;Multirriscos Comercial;Allianz;854,11;879,73;Anual;12/05/2027;21/08/2015;0;
-ZU-26000040;C0023;Bruno Silva Santos;Particular;+351 938 595 300;bruno.santos12@exemplo.pt;WhatsApp;Automóvel;Zurich;357,76;379,23;Anual;22/11/2026;20/10/2015;0;Pagamento por débito direto
-AL-27000041;C0023;Bruno Silva Santos;Particular;+351 938 595 300;bruno.santos12@exemplo.pt;WhatsApp;Multirriscos Habitação;Allianz;371,70;353,11;Anual;10/01/2027;20/10/2015;0;
-AL-27000042;C0024;Sérgio Nunes Santos;Particular;+351 930 627 694;sergio.santos62@exemplo.pt;Email;Multirriscos Habitação;Allianz;169,50;177,97;Mensal;10/04/2027;06/01/2018;2;
-AL-27000043;C0024;Sérgio Nunes Santos;Particular;+351 930 627 694;sergio.santos62@exemplo.pt;Email;Vida Crédito Habitação;Allianz;469,21;478,59;Anual;04/03/2027;06/01/2018;0;
-AL-27000044;C0024;Sérgio Nunes Santos;Particular;+351 930 627 694;sergio.santos62@exemplo.pt;Email;Automóvel;Allianz;246,83;251,77;Anual;15/02/2027;06/01/2018;0;
-AL-27000045;C0024;Sérgio Nunes Santos;Particular;+351 930 627 694;sergio.santos62@exemplo.pt;Email;Saúde;Allianz;1170,43;1334,29;Anual;21/03/2027;06/01/2018;0;
-UN-27000046;C0025;Transportes Norte Mendes Unipessoal Lda.;Empresa;+351 911 688 680;geral@transportesnorte25.exemplo.pt;WhatsApp;Multirriscos Comercial;Una Seguros;1917,12;1993,80;Mensal;10/03/2027;09/10/2012;1;Tem crédito habitação no Millennium
-UN-26000047;C0025;Transportes Norte Mendes Unipessoal Lda.;Empresa;+351 911 688 680;geral@transportesnorte25.exemplo.pt;WhatsApp;Acidentes de Trabalho;Una Seguros;1416,04;1784,21;Anual;18/12/2026;09/10/2012;2;
-UN-26000048;C0025;Transportes Norte Mendes Unipessoal Lda.;Empresa;+351 911 688 680;geral@transportesnorte25.exemplo.pt;WhatsApp;Frota Automóvel;Una Seguros;1892,58;1911,51;Semestral;24/12/2026;09/10/2012;0;
-ZU-27000049;C0026;António Ribeiro Alves;Particular;+351 921 105 944;antonio.alves12@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;421,86;447,17;Anual;20/05/2027;11/10/2025;0;Comentou que o prémio subiu muito no ano passado
-ZU-26000050;C0026;António Ribeiro Alves;Particular;+351 921 105 944;antonio.alves12@exemplo.pt;WhatsApp;Saúde;Zurich;837,16;929,25;Semestral;20/12/2026;11/10/2025;0;
-ZU-27000051;C0026;António Ribeiro Alves;Particular;+351 921 105 944;antonio.alves12@exemplo.pt;WhatsApp;Animais de Companhia;Zurich;150,51;150,51;Anual;15/03/2027;11/10/2025;0;
-CA-26000052;C0027;Carlos Pires Carvalho;Particular;+351 912 364 950;carlos.carvalho37@exemplo.pt;Email;Vida Crédito Habitação;Caravela;401,57;417,63;Anual;25/11/2026;19/02/2012;0;
-CA-27000053;C0028;Hugo Rocha Carvalho;Particular;+351 919 310 561;hugo.carvalho26@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;335,62;345,69;Mensal;06/01/2027;04/04/2026;0;Trocou de carro em março
-LU-27000054;C0029;Paulo Carvalho Reis;Particular;+351 919 165 233;paulo.reis14@exemplo.pt;Telefone;Multirriscos Habitação;Lusitania;473,07;487,26;Mensal;26/01/2027;26/05/2021;0;
-LU-27000055;C0029;Paulo Carvalho Reis;Particular;+351 919 165 233;paulo.reis14@exemplo.pt;Telefone;Saúde;Lusitania;931,26;996,45;Anual;14/04/2027;26/05/2021;1;
-CA-27000056;C0030;Clínica Sorriso Vieira S.A.;Empresa;+351 932 741 346;geral@clinicasorriso30.exemplo.pt;Email;Frota Automóvel;Caravela;2321,83;2368,27;Trimestral;10/03/2027;31/08/2022;0;Trocou de carro em março
-AT-26000057;C0031;Isabel Cunha Coelho;Particular;+351 920 658 767;isabel.coelho70@exemplo.pt;WhatsApp;Automóvel;Atlântida Seguros;325,18;373,96;Mensal;25/12/2026;25/09/2025;1;Pediu para comparar com seguro online
-AG-27000058;C0032;António Gonçalves Ramos;Particular;+351 922 684 876;antonio.ramos85@exemplo.pt;WhatsApp;Multirriscos Habitação;Ageas Seguros;479,86;479,86;Semestral;09/01/2027;17/08/2015;0;
-AG-27000059;C0032;António Gonçalves Ramos;Particular;+351 922 684 876;antonio.ramos85@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;892,37;892,37;Anual;06/06/2027;17/08/2015;0;
-AG-27000060;C0033;Helena Costa Gomes;Particular;+351 915 764 172;helena.gomes60@exemplo.pt;WhatsApp;Saúde;Ageas Seguros;1087,63;1185,52;Anual;15/04/2027;07/01/2018;0;Insatisfeito com a oficina convencionada
-AG-26000061;C0034;Sara Pinto Lopes;Particular;+351 911 229 150;sara.lopes46@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;853,09;955,46;Anual;29/11/2026;13/07/2016;1;
-AG-27000062;C0034;Sara Pinto Lopes;Particular;+351 911 229 150;sara.lopes46@exemplo.pt;WhatsApp;Multirriscos Habitação;Ageas Seguros;134,74;134,74;Mensal;01/01/2027;13/07/2016;1;
-AG-26000063;C0035;Padaria Estrela Correia Unipessoal Lda.;Empresa;+351 968 307 415;geral@padariaestrela35.exemplo.pt;WhatsApp;Responsabilidade Civil;Ageas Seguros;515,11;504,81;Anual;30/12/2026;19/04/2016;0;
-LU-27000064;C0035;Padaria Estrela Correia Unipessoal Lda.;Empresa;+351 968 307 415;geral@padariaestrela35.exemplo.pt;WhatsApp;Acidentes de Trabalho;Lusitania;642,73;726,28;Trimestral;07/03/2027;19/04/2016;1;
-LU-27000065;C0036;Rui Pereira Gomes;Particular;+351 963 130 703;rui.gomes20@exemplo.pt;Email;Automóvel;Lusitania;725,72;762,01;Trimestral;28/03/2027;22/07/2026;0;
-LU-26000066;C0036;Rui Pereira Gomes;Particular;+351 963 130 703;rui.gomes20@exemplo.pt;Email;Vida Crédito Habitação;Lusitania;808,35;840,68;Trimestral;28/11/2026;22/07/2026;1;
-LU-26000067;C0036;Rui Pereira Gomes;Particular;+351 963 130 703;rui.gomes20@exemplo.pt;Email;Multirriscos Habitação;Lusitania;319,59;329,18;Anual;14/11/2026;22/07/2026;0;
-FI-27000068;C0036;Rui Pereira Gomes;Particular;+351 963 130 703;rui.gomes20@exemplo.pt;Email;Acidentes Pessoais;Fidelidade;150,25;159,27;Anual;15/04/2027;22/07/2026;0;
-UN-26000069;C0037;Gonçalo Sousa Ramos;Particular;+351 963 542 382;goncalo.ramos7@exemplo.pt;Telefone;Automóvel;Una Seguros;437,23;450,35;Trimestral;22/12/2026;30/08/2024;0;
-AL-27000070;C0037;Gonçalo Sousa Ramos;Particular;+351 963 542 382;goncalo.ramos7@exemplo.pt;Telefone;Multirriscos Habitação;Allianz;319,68;329,27;Mensal;09/06/2027;30/08/2024;1;
-CA-27000071;C0037;Gonçalo Sousa Ramos;Particular;+351 963 542 382;goncalo.ramos7@exemplo.pt;Telefone;Vida Crédito Habitação;Caravela;235,72;235,72;Mensal;13/01/2027;30/08/2024;0;
-FI-27000072;C0038;Rui Almeida Pereira;Particular;+351 929 501 358;rui.pereira27@exemplo.pt;Email;Automóvel;Fidelidade;545,15;583,31;Anual;03/01/2027;11/06/2022;1;
-FI-27000073;C0039;Helena Ferreira Carvalho;Particular;+351 919 328 283;helena.carvalho3@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;183,11;183,11;Anual;02/03/2027;07/10/2015;0;Recomendou-nos a um amigo
-AG-26000074;C0039;Helena Ferreira Carvalho;Particular;+351 919 328 283;helena.carvalho3@exemplo.pt;WhatsApp;Vida Crédito Habitação;Ageas Seguros;597,58;633,43;Anual;16/11/2026;07/10/2015;0;
-AG-26000075;C0039;Helena Ferreira Carvalho;Particular;+351 919 328 283;helena.carvalho3@exemplo.pt;WhatsApp;Saúde;Ageas Seguros;367,87;367,87;Anual;24/12/2026;07/10/2015;0;
-AG-27000076;C0039;Helena Ferreira Carvalho;Particular;+351 919 328 283;helena.carvalho3@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;845,88;871,26;Semestral;15/01/2027;07/10/2015;0;
-AG-26000077;C0040;Paulo Costa Santos;Particular;+351 929 932 789;paulo.santos97@exemplo.pt;Email;Multirriscos Habitação;Ageas Seguros;113,29;113,29;Trimestral;19/12/2026;06/01/2025;2;Insatisfeito com a oficina convencionada
-AG-27000078;C0040;Paulo Costa Santos;Particular;+351 929 932 789;paulo.santos97@exemplo.pt;Email;Automóvel;Ageas Seguros;581,15;604,40;Anual;04/04/2027;06/01/2025;0;
-AL-27000079;C0040;Paulo Costa Santos;Particular;+351 929 932 789;paulo.santos97@exemplo.pt;Email;Acidentes Pessoais;Allianz;89,13;93,59;Trimestral;07/06/2027;06/01/2025;0;
-LU-26000080;C0041;Luís Gonçalves Rodrigues;Particular;+351 911 683 981;luis.rodrigues82@exemplo.pt;Telefone;Automóvel;Lusitania;528,93;539,51;Anual;18/12/2026;30/08/2016;0;
-UN-26000081;C0041;Luís Gonçalves Rodrigues;Particular;+351 911 683 981;luis.rodrigues82@exemplo.pt;Telefone;Multirriscos Habitação;Una Seguros;142,79;147,07;Anual;19/12/2026;30/08/2016;0;
-LU-27000082;C0041;Luís Gonçalves Rodrigues;Particular;+351 911 683 981;luis.rodrigues82@exemplo.pt;Telefone;Vida Crédito Habitação;Lusitania;315,72;315,72;Anual;12/05/2027;30/08/2016;1;
-LU-27000083;C0042;Hugo Cardoso Gomes;Particular;+351 969 591 880;hugo.gomes98@exemplo.pt;Telefone;Multirriscos Habitação;Lusitania;273,82;273,82;Mensal;14/06/2027;22/11/2014;1;
-ZU-27000084;C0043;Talho Moderno Monteiro S.A.;Empresa;+351 966 173 717;geral@talhomoderno43.exemplo.pt;WhatsApp;Responsabilidade Civil;Zurich;650,12;682,63;Anual;13/06/2027;08/06/2020;0;
-ZU-26000085;C0043;Talho Moderno Monteiro S.A.;Empresa;+351 966 173 717;geral@talhomoderno43.exemplo.pt;WhatsApp;Frota Automóvel;Zurich;2217,44;2217,44;Mensal;17/12/2026;08/06/2020;0;
-LU-26000086;C0044;Inês Almeida Fernandes;Particular;+351 922 160 462;ines.fernandes22@exemplo.pt;WhatsApp;Automóvel;Lusitania;698,23;726,16;Anual;27/11/2026;06/11/2014;0;Recebeu proposta de outra seguradora
-ZU-27000087;C0045;Helena Cardoso Almeida;Particular;+351 919 133 342;helena.almeida38@exemplo.pt;WhatsApp;Saúde;Zurich;699,23;699,23;Mensal;05/01/2027;26/11/2025;0;Recomendou-nos a um amigo
-ZU-27000088;C0046;Pedro Costa Simões;Particular;+351 963 396 360;pedro.simoes57@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;271,06;287,32;Mensal;13/02/2027;12/12/2012;0;Mudou de casa recentemente
-LU-27000089;C0046;Pedro Costa Simões;Particular;+351 963 396 360;pedro.simoes57@exemplo.pt;WhatsApp;Automóvel;Lusitania;629,84;648,74;Mensal;28/04/2027;12/12/2012;0;
-FI-27000090;C0046;Pedro Costa Simões;Particular;+351 963 396 360;pedro.simoes57@exemplo.pt;WhatsApp;Saúde;Fidelidade;1039,58;1216,31;Mensal;21/02/2027;12/12/2012;0;
-ZU-27000091;C0047;Tiago Cruz Pires;Particular;+351 915 177 454;tiago.pires69@exemplo.pt;WhatsApp;Automóvel;Zurich;264,83;264,83;Mensal;08/05/2027;25/05/2014;0;Pediu para comparar com seguro online
-FI-26000092;C0047;Tiago Cruz Pires;Particular;+351 915 177 454;tiago.pires69@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;289,75;298,44;Anual;10/12/2026;25/05/2014;0;
-FI-27000093;C0048;António Pereira Monteiro;Particular;+351 963 836 660;antonio.monteiro74@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;196,86;202,77;Semestral;20/05/2027;24/01/2012;0;
-FI-27000094;C0048;António Pereira Monteiro;Particular;+351 963 836 660;antonio.monteiro74@exemplo.pt;WhatsApp;Automóvel;Fidelidade;641,89;641,89;Anual;06/01/2027;24/01/2012;0;
-FI-27000095;C0049;Maria Almeida Alves;Particular;+351 921 863 170;maria.alves41@exemplo.pt;Email;Automóvel;Fidelidade;442,45;455,72;Trimestral;26/05/2027;20/10/2023;0;Tem crédito habitação no Millennium
-FI-27000096;C0049;Maria Almeida Alves;Particular;+351 921 863 170;maria.alves41@exemplo.pt;Email;Acidentes Pessoais;Fidelidade;160,43;163,64;Trimestral;13/02/2027;20/10/2023;0;
-FI-27000097;C0049;Maria Almeida Alves;Particular;+351 921 863 170;maria.alves41@exemplo.pt;Email;Vida Crédito Habitação;Fidelidade;658,81;678,57;Trimestral;06/05/2027;20/10/2023;0;
-LU-27000098;C0050;Ana Gomes Reis;Particular;+351 961 238 645;ana.reis29@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;387,91;407,31;Anual;14/02/2027;13/03/2026;0;
-LU-27000099;C0051;Transportes Norte Mendes S.A.;Empresa;+351 939 391 997;geral@transportesnorte51.exemplo.pt;Email;Acidentes de Trabalho;Lusitania;957,92;1005,82;Semestral;19/03/2027;08/02/2012;0;
-ZU-27000100;C0052;André Coelho Ramos;Particular;+351 924 906 428;andre.ramos36@exemplo.pt;WhatsApp;Vida Crédito Habitação;Zurich;674,04;694,26;Anual;29/01/2027;16/10/2016;0;
-ZU-27000101;C0052;André Coelho Ramos;Particular;+351 924 906 428;andre.ramos36@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;162,64;162,64;Anual;08/04/2027;16/10/2016;0;
-FI-27000102;C0053;Paulo Moreira Oliveira;Particular;+351 923 137 915;paulo.oliveira52@exemplo.pt;Email;Vida Crédito Habitação;Fidelidade;218,08;218,08;Trimestral;11/01/2027;03/10/2020;0;
-ZU-27000103;C0054;Fernando Costa Mendes;Particular;+351 927 408 379;fernando.mendes81@exemplo.pt;Email;Multirriscos Habitação;Zurich;398,66;410,62;Anual;29/01/2027;20/10/2016;1;
-ZU-27000104;C0054;Fernando Costa Mendes;Particular;+351 927 408 379;fernando.mendes81@exemplo.pt;Email;Vida Crédito Habitação;Zurich;235,32;235,32;Anual;14/06/2027;20/10/2016;0;
-ZU-27000105;C0054;Fernando Costa Mendes;Particular;+351 927 408 379;fernando.mendes81@exemplo.pt;Email;Automóvel;Zurich;349,20;356,18;Mensal;15/03/2027;20/10/2016;0;
-AG-26000106;C0055;Farmácia Nova Ribeiro S.A.;Empresa;+351 964 842 555;geral@farmacianova55.exemplo.pt;WhatsApp;Frota Automóvel;Ageas Seguros;6753,75;7901,89;Mensal;01/12/2026;02/10/2013;1;Tem crédito habitação no Millennium
-AG-27000107;C0055;Farmácia Nova Ribeiro S.A.;Empresa;+351 964 842 555;geral@farmacianova55.exemplo.pt;WhatsApp;Responsabilidade Civil;Ageas Seguros;425,83;438,60;Anual;12/01/2027;02/10/2013;2;
-LU-27000108;C0056;Catarina Martins Mendes;Particular;+351 969 483 839;catarina.mendes52@exemplo.pt;WhatsApp;Saúde;Lusitania;339,32;369,86;Semestral;10/02/2027;21/01/2012;0;Tem crédito habitação no Millennium
-ZU-27000109;C0057;Marta Carvalho Correia;Particular;+351 937 501 745;marta.correia87@exemplo.pt;WhatsApp;Automóvel;Zurich;272,56;310,72;Anual;28/01/2027;06/01/2023;1;Pagamento por débito direto
-LU-27000110;C0057;Marta Carvalho Correia;Particular;+351 937 501 745;marta.correia87@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;175,95;179,47;Semestral;03/04/2027;06/01/2023;1;
-AL-27000111;C0058;Restaurante O Lagar Vieira Lda.;Empresa;+351 961 341 559;geral@restauranteolagar58.exemplo.pt;WhatsApp;Responsabilidade Civil;Allianz;1178,06;1248,74;Mensal;22/02/2027;15/09/2016;0;Tem crédito habitação no Millennium
-UN-27000112;C0059;Mariana Pereira Teixeira;Particular;+351 966 347 400;mariana.teixeira16@exemplo.pt;WhatsApp;Vida Crédito Habitação;Una Seguros;494,53;524,20;Mensal;27/04/2027;16/05/2016;1;Trocou de carro em março
-FI-27000113;C0059;Mariana Pereira Teixeira;Particular;+351 966 347 400;mariana.teixeira16@exemplo.pt;WhatsApp;Automóvel;Fidelidade;478,56;492,92;Anual;23/04/2027;16/05/2016;0;
-UN-27000114;C0060;Sérgio Nunes Rodrigues;Particular;+351 967 248 280;sergio.rodrigues73@exemplo.pt;WhatsApp;Acidentes Pessoais;Una Seguros;193,84;201,59;Mensal;10/02/2027;24/11/2014;0;
-UN-26000115;C0060;Sérgio Nunes Rodrigues;Particular;+351 967 248 280;sergio.rodrigues73@exemplo.pt;WhatsApp;Automóvel;Una Seguros;437,30;489,78;Anual;30/12/2026;24/11/2014;1;
-LU-26000116;C0061;Raquel Correia Oliveira;Particular;+351 923 415 920;raquel.oliveira68@exemplo.pt;Telefone;Vida Crédito Habitação;Lusitania;558,46;591,97;Anual;05/12/2026;15/09/2014;0;
-LU-27000117;C0061;Raquel Correia Oliveira;Particular;+351 923 415 920;raquel.oliveira68@exemplo.pt;Telefone;Automóvel;Lusitania;672,32;685,77;Anual;09/01/2027;15/09/2014;0;
-LU-27000118;C0061;Raquel Correia Oliveira;Particular;+351 923 415 920;raquel.oliveira68@exemplo.pt;Telefone;Multirriscos Habitação;Lusitania;396,63;408,53;Anual;23/02/2027;15/09/2014;0;
-AG-27000119;C0061;Raquel Correia Oliveira;Particular;+351 923 415 920;raquel.oliveira68@exemplo.pt;Telefone;Saúde;Ageas Seguros;793,26;959,84;Mensal;10/01/2027;15/09/2014;1;
-FI-27000120;C0062;Manuel Moreira Antunes;Particular;+351 961 396 553;manuel.antunes86@exemplo.pt;WhatsApp;Automóvel;Fidelidade;798,52;926,28;Semestral;02/06/2027;04/12/2017;1;
-FI-27000121;C0063;Diogo Ramos Almeida;Particular;+351 933 527 231;diogo.almeida44@exemplo.pt;Telefone;Automóvel;Fidelidade;428,88;450,32;Mensal;21/04/2027;05/04/2012;0;Filho começou a conduzir este ano
-FI-27000122;C0063;Diogo Ramos Almeida;Particular;+351 933 527 231;diogo.almeida44@exemplo.pt;Telefone;Saúde;Fidelidade;746,65;881,05;Mensal;30/04/2027;05/04/2012;0;
-CA-26000123;C0064;Nuno Monteiro Soares;Particular;+351 926 999 556;nuno.soares70@exemplo.pt;WhatsApp;Acidentes Pessoais;Caravela;160,55;160,55;Mensal;25/11/2026;14/09/2021;0;Reclamou da demora no último sinistro
-ZU-27000124;C0065;Tiago Ribeiro Monteiro;Particular;+351 913 189 304;tiago.monteiro75@exemplo.pt;Email;Multirriscos Habitação;Zurich;213,94;213,94;Semestral;19/02/2027;25/09/2021;3;
-ZU-27000125;C0065;Tiago Ribeiro Monteiro;Particular;+351 913 189 304;tiago.monteiro75@exemplo.pt;Email;Vida Crédito Habitação;Zurich;655,28;674,94;Mensal;20/02/2027;25/09/2021;0;
-LU-27000126;C0066;Pedro Santos Moreira;Particular;+351 926 438 137;pedro.moreira12@exemplo.pt;WhatsApp;Automóvel;Lusitania;249,29;289,18;Semestral;13/02/2027;12/01/2018;1;
-AL-26000127;C0066;Pedro Santos Moreira;Particular;+351 926 438 137;pedro.moreira12@exemplo.pt;WhatsApp;Vida Crédito Habitação;Allianz;658,05;671,21;Semestral;29/12/2026;12/01/2018;0;
-AL-27000128;C0066;Pedro Santos Moreira;Particular;+351 926 438 137;pedro.moreira12@exemplo.pt;WhatsApp;Animais de Companhia;Allianz;106,52;109,72;Anual;27/01/2027;12/01/2018;0;
-AL-27000129;C0066;Pedro Santos Moreira;Particular;+351 926 438 137;pedro.moreira12@exemplo.pt;WhatsApp;Multirriscos Habitação;Allianz;129,77;133,66;Anual;03/01/2027;12/01/2018;0;
-ZU-27000130;C0067;Rita Gonçalves Martins;Particular;+351 912 943 650;rita.martins85@exemplo.pt;WhatsApp;Saúde;Zurich;1260,39;1310,81;Anual;24/03/2027;18/07/2019;1;Insatisfeito com a oficina convencionada
-AL-26000131;C0068;André Costa Coelho;Particular;+351 939 765 964;andre.coelho22@exemplo.pt;Email;Automóvel;Allianz;248,24;255,69;Mensal;04/12/2026;19/09/2022;0;Cliente prefere contacto à tarde
-LU-26000132;C0068;André Costa Coelho;Particular;+351 939 765 964;andre.coelho22@exemplo.pt;Email;Vida Crédito Habitação;Lusitania;676,84;690,38;Mensal;04/12/2026;19/09/2022;0;
-AT-26000133;C0068;André Costa Coelho;Particular;+351 939 765 964;andre.coelho22@exemplo.pt;Email;Multirriscos Habitação;Atlântida Seguros;458,39;485,89;Mensal;26/12/2026;19/09/2022;3;
-AL-26000134;C0068;André Costa Coelho;Particular;+351 939 765 964;andre.coelho22@exemplo.pt;Email;Animais de Companhia;Allianz;146,22;149,14;Anual;11/12/2026;19/09/2022;0;
-AL-26000135;C0069;Gráfica Lisboa Santos Unipessoal Lda.;Empresa;+351 919 117 305;geral@graficalisboa69.exemplo.pt;WhatsApp;Responsabilidade Civil;Allianz;500,21;530,22;Anual;15/11/2026;27/02/2016;0;Pagamento por débito direto
-GE-27000136;C0070;Isabel Costa Neves;Particular;+351 936 336 706;isabel.neves44@exemplo.pt;Email;Automóvel;Generali Tranquilidade;573,79;573,79;Trimestral;04/01/2027;21/08/2021;0;Trocou de carro em março
-AL-27000137;C0070;Isabel Costa Neves;Particular;+351 936 336 706;isabel.neves44@exemplo.pt;Email;Saúde;Allianz;380,80;437,92;Anual;13/06/2027;21/08/2021;0;
-AG-27000138;C0071;Luís Cardoso Cunha;Particular;+351 924 680 592;luis.cunha85@exemplo.pt;Email;Saúde;Ageas Seguros;603,94;682,45;Trimestral;16/02/2027;13/08/2015;2;Trocou de carro em março
-AG-27000139;C0071;Luís Cardoso Cunha;Particular;+351 924 680 592;luis.cunha85@exemplo.pt;Email;Automóvel;Ageas Seguros;467,59;509,67;Anual;28/03/2027;13/08/2015;0;
-AL-27000140;C0072;Pedro Teixeira Cardoso;Particular;+351 935 905 539;pedro.cardoso66@exemplo.pt;Telefone;Vida Crédito Habitação;Allianz;487,42;506,92;Anual;04/05/2027;21/05/2016;0;Perguntou se havia opções mais baratas
-AG-26000141;C0073;Sérgio Cruz Correia;Particular;+351 915 617 519;sergio.correia60@exemplo.pt;Email;Multirriscos Habitação;Ageas Seguros;162,42;165,67;Anual;04/12/2026;30/10/2012;0;Trocou de carro em março
-AG-27000142;C0073;Sérgio Cruz Correia;Particular;+351 915 617 519;sergio.correia60@exemplo.pt;Email;Automóvel;Ageas Seguros;682,92;819,50;Anual;17/02/2027;30/10/2012;1;
-AG-26000143;C0073;Sérgio Cruz Correia;Particular;+351 915 617 519;sergio.correia60@exemplo.pt;Email;Acidentes Pessoais;Ageas Seguros;213,13;217,39;Trimestral;20/12/2026;30/10/2012;0;
-AG-27000144;C0073;Sérgio Cruz Correia;Particular;+351 915 617 519;sergio.correia60@exemplo.pt;Email;Saúde;Ageas Seguros;325,66;361,48;Anual;11/05/2027;30/10/2012;0;
-ZU-27000145;C0074;Diogo Nunes Pinto;Particular;+351 916 211 180;diogo.pinto64@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;397,95;421,83;Anual;26/01/2027;12/10/2016;0;
-ZU-26000146;C0074;Diogo Nunes Pinto;Particular;+351 916 211 180;diogo.pinto64@exemplo.pt;WhatsApp;Automóvel;Zurich;606,22;691,09;Semestral;09/12/2026;12/10/2016;1;
-ZU-26000147;C0074;Diogo Nunes Pinto;Particular;+351 916 211 180;diogo.pinto64@exemplo.pt;WhatsApp;Animais de Companhia;Zurich;152,12;155,16;Mensal;22/12/2026;12/10/2016;0;
-ZU-27000148;C0074;Diogo Nunes Pinto;Particular;+351 916 211 180;diogo.pinto64@exemplo.pt;WhatsApp;Saúde;Zurich;746,61;798,87;Anual;31/01/2027;12/10/2016;0;
-LU-26000149;C0075;Tiago Santos Martins;Particular;+351 935 848 109;tiago.martins69@exemplo.pt;Email;Multirriscos Habitação;Lusitania;123,39;129,56;Semestral;12/12/2026;02/08/2021;3;
-LU-27000150;C0075;Tiago Santos Martins;Particular;+351 935 848 109;tiago.martins69@exemplo.pt;Email;Saúde;Lusitania;1347,66;1522,86;Anual;14/04/2027;02/08/2021;0;
-LU-27000151;C0076;Pedro Gonçalves Cardoso;Particular;+351 929 997 645;pedro.cardoso64@exemplo.pt;Email;Automóvel;Lusitania;433,26;454,92;Anual;12/01/2027;22/05/2022;0;Recomendou-nos a um amigo
-ZU-27000152;C0077;Talho Moderno Monteiro Lda.;Empresa;+351 929 966 135;geral@talhomoderno77.exemplo.pt;WhatsApp;Acidentes de Trabalho;Zurich;2189,36;2495,87;Semestral;05/02/2027;30/01/2015;1;
-ZU-27000153;C0077;Talho Moderno Monteiro Lda.;Empresa;+351 929 966 135;geral@talhomoderno77.exemplo.pt;WhatsApp;Responsabilidade Civil;Zurich;272,87;281,06;Semestral;18/01/2027;30/01/2015;2;
-GE-26000154;C0078;Sara Ferreira Moreira;Particular;+351 969 763 632;sara.moreira32@exemplo.pt;Telefone;Automóvel;Generali Tranquilidade;690,17;724,68;Anual;17/12/2026;09/10/2024;0;Perguntou se havia opções mais baratas
-CA-27000155;C0079;Raquel Cruz Teixeira;Particular;+351 930 100 875;raquel.teixeira41@exemplo.pt;WhatsApp;Automóvel;Caravela;479,04;637,12;Anual;20/01/2027;31/03/2025;2;Filho começou a conduzir este ano
-CA-27000156;C0079;Raquel Cruz Teixeira;Particular;+351 930 100 875;raquel.teixeira41@exemplo.pt;WhatsApp;Saúde;Caravela;851,37;910,97;Mensal;06/01/2027;31/03/2025;0;
-CA-27000157;C0079;Raquel Cruz Teixeira;Particular;+351 930 100 875;raquel.teixeira41@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;199,31;211,27;Mensal;10/04/2027;31/03/2025;1;
-UN-27000158;C0080;Paulo Lopes Silva;Particular;+351 965 454 216;paulo.silva9@exemplo.pt;Email;Automóvel;Una Seguros;771,10;979,30;Anual;02/02/2027;29/06/2014;2;Filho começou a conduzir este ano
-UN-26000159;C0080;Paulo Lopes Silva;Particular;+351 965 454 216;paulo.silva9@exemplo.pt;Email;Multirriscos Habitação;Una Seguros;181,18;190,24;Semestral;08/12/2026;29/06/2014;0;
-UN-27000160;C0081;Filipe Soares Marques;Particular;+351 918 546 397;filipe.marques60@exemplo.pt;WhatsApp;Automóvel;Una Seguros;568,01;596,41;Anual;28/01/2027;27/11/2015;0;Tem crédito habitação no Millennium
-UN-27000161;C0081;Filipe Soares Marques;Particular;+351 918 546 397;filipe.marques60@exemplo.pt;WhatsApp;Multirriscos Habitação;Una Seguros;280,18;280,18;Anual;10/02/2027;27/11/2015;3;
-UN-27000162;C0081;Filipe Soares Marques;Particular;+351 918 546 397;filipe.marques60@exemplo.pt;WhatsApp;Vida Crédito Habitação;Una Seguros;837,85;862,99;Semestral;06/01/2027;27/11/2015;0;
-UN-27000163;C0081;Filipe Soares Marques;Particular;+351 918 546 397;filipe.marques60@exemplo.pt;WhatsApp;Animais de Companhia;Una Seguros;139,11;143,28;Anual;06/06/2027;27/11/2015;0;
-AL-27000164;C0082;Hugo Gonçalves Ramos;Particular;+351 931 986 468;hugo.ramos84@exemplo.pt;Telefone;Automóvel;Allianz;230,07;223,17;Anual;26/02/2027;31/10/2022;0;Pediu para comparar com seguro online
-GE-27000165;C0083;Paulo Ferreira Sousa;Particular;+351 923 241 795;paulo.sousa13@exemplo.pt;WhatsApp;Automóvel;Generali Tranquilidade;723,78;810,63;Anual;21/03/2027;01/11/2016;1;Pagamento por débito direto
-GE-27000166;C0083;Paulo Ferreira Sousa;Particular;+351 923 241 795;paulo.sousa13@exemplo.pt;WhatsApp;Multirriscos Habitação;Generali Tranquilidade;314,25;323,68;Anual;08/06/2027;01/11/2016;0;
-UN-27000167;C0084;Bruno Neves Moreira;Particular;+351 913 999 994;bruno.moreira68@exemplo.pt;Telefone;Multirriscos Habitação;Una Seguros;298,51;298,51;Mensal;14/05/2027;09/03/2017;1;
-UN-26000168;C0084;Bruno Neves Moreira;Particular;+351 913 999 994;bruno.moreira68@exemplo.pt;Telefone;Automóvel;Una Seguros;337,20;434,99;Trimestral;09/12/2026;09/03/2017;2;
-UN-27000169;C0084;Bruno Neves Moreira;Particular;+351 913 999 994;bruno.moreira68@exemplo.pt;Telefone;Vida Crédito Habitação;Una Seguros;559,39;592,95;Semestral;20/02/2027;09/03/2017;0;
-ZU-27000170;C0085;Fernando Coelho Gomes;Particular;+351 937 133 761;fernando.gomes2@exemplo.pt;WhatsApp;Automóvel;Zurich;873,68;1240,63;Anual;27/03/2027;19/04/2017;3;Tem crédito habitação no Millennium
-UN-27000171;C0085;Fernando Coelho Gomes;Particular;+351 937 133 761;fernando.gomes2@exemplo.pt;WhatsApp;Saúde;Una Seguros;428,66;458,67;Mensal;22/03/2027;19/04/2017;0;
-UN-27000172;C0085;Fernando Coelho Gomes;Particular;+351 937 133 761;fernando.gomes2@exemplo.pt;WhatsApp;Acidentes Pessoais;Una Seguros;63,59;65,50;Anual;24/02/2027;19/04/2017;0;
-ZU-27000173;C0086;Tiago Nunes Carvalho;Particular;+351 932 324 690;tiago.carvalho85@exemplo.pt;WhatsApp;Automóvel;Zurich;303,65;340,09;Semestral;10/05/2027;23/04/2017;1;Tem crédito habitação no Millennium
-AG-27000174;C0086;Tiago Nunes Carvalho;Particular;+351 932 324 690;tiago.carvalho85@exemplo.pt;WhatsApp;Multirriscos Habitação;Ageas Seguros;466,66;494,66;Anual;14/03/2027;23/04/2017;0;
-UN-27000175;C0087;Isabel Pereira Sousa;Particular;+351 934 395 440;isabel.sousa58@exemplo.pt;WhatsApp;Saúde;Una Seguros;1112,77;1135,03;Anual;29/05/2027;22/01/2013;0;
-UN-27000176;C0087;Isabel Pereira Sousa;Particular;+351 934 395 440;isabel.sousa58@exemplo.pt;WhatsApp;Automóvel;Una Seguros;478,90;526,79;Anual;29/04/2027;22/01/2013;0;
-UN-27000177;C0087;Isabel Pereira Sousa;Particular;+351 934 395 440;isabel.sousa58@exemplo.pt;WhatsApp;Acidentes Pessoais;Una Seguros;200,15;190,14;Semestral;03/01/2027;22/01/2013;1;
-LU-26000178;C0088;Fernando Sousa Vieira;Particular;+351 963 500 347;fernando.vieira13@exemplo.pt;Email;Saúde;Lusitania;1160,12;1229,73;Mensal;12/12/2026;07/12/2015;1;
-CA-27000179;C0088;Fernando Sousa Vieira;Particular;+351 963 500 347;fernando.vieira13@exemplo.pt;Email;Vida Crédito Habitação;Caravela;735,19;764,60;Mensal;17/01/2027;07/12/2015;0;
-AG-27000180;C0089;Beatriz Pereira Mendes;Particular;+351 966 457 917;beatriz.mendes12@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;761,67;830,22;Mensal;14/03/2027;24/01/2015;1;Cliente prefere contacto à tarde
-AG-26000181;C0089;Beatriz Pereira Mendes;Particular;+351 966 457 917;beatriz.mendes12@exemplo.pt;WhatsApp;Vida Crédito Habitação;Ageas Seguros;475,06;489,31;Anual;29/11/2026;24/01/2015;0;
-LU-26000182;C0090;Susana Monteiro Neves;Particular;+351 930 244 253;susana.neves25@exemplo.pt;WhatsApp;Saúde;Lusitania;767,27;797,96;Anual;30/12/2026;25/01/2026;0;Recomendou-nos a um amigo
-GE-27000183;C0091;Carla Monteiro Vieira;Particular;+351 936 427 430;carla.vieira75@exemplo.pt;WhatsApp;Automóvel;Generali Tranquilidade;811,63;868,44;Trimestral;19/03/2027;29/01/2019;0;
-CA-26000184;C0091;Carla Monteiro Vieira;Particular;+351 936 427 430;carla.vieira75@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;223,36;223,36;Semestral;04/12/2026;29/01/2019;0;
-ZU-27000185;C0091;Carla Monteiro Vieira;Particular;+351 936 427 430;carla.vieira75@exemplo.pt;WhatsApp;Vida Crédito Habitação;Zurich;869,59;895,68;Anual;20/01/2027;29/01/2019;0;
-ZU-26000186;C0092;Bruno Vieira Soares;Particular;+351 965 434 951;bruno.soares73@exemplo.pt;WhatsApp;Acidentes Pessoais;Zurich;164,08;172,28;Semestral;26/12/2026;15/09/2016;0;Reclamou da demora no último sinistro
-GE-26000187;C0092;Bruno Vieira Soares;Particular;+351 965 434 951;bruno.soares73@exemplo.pt;WhatsApp;Multirriscos Habitação;Generali Tranquilidade;223,85;230,57;Anual;28/11/2026;15/09/2016;0;
-AL-27000188;C0093;Helena Cunha Teixeira;Particular;+351 963 553 217;helena.teixeira34@exemplo.pt;WhatsApp;Multirriscos Habitação;Allianz;255,21;255,21;Mensal;23/02/2027;17/04/2018;3;Muito satisfeito com o atendimento
-AL-27000189;C0093;Helena Cunha Teixeira;Particular;+351 963 553 217;helena.teixeira34@exemplo.pt;WhatsApp;Vida Crédito Habitação;Allianz;317,15;326,66;Anual;19/03/2027;17/04/2018;0;
-AL-26000190;C0094;Hugo Sousa Pereira;Particular;+351 933 671 567;hugo.pereira21@exemplo.pt;Email;Animais de Companhia;Allianz;204,84;204,84;Semestral;18/12/2026;06/06/2013;0;Comentou que o prémio subiu muito no ano passado
-CA-27000191;C0094;Hugo Sousa Pereira;Particular;+351 933 671 567;hugo.pereira21@exemplo.pt;Email;Vida Crédito Habitação;Caravela;792,18;815,95;Anual;03/03/2027;06/06/2013;0;
-AL-27000192;C0094;Hugo Sousa Pereira;Particular;+351 933 671 567;hugo.pereira21@exemplo.pt;Email;Multirriscos Habitação;Allianz;190,37;197,98;Trimestral;10/01/2027;06/06/2013;0;
-AL-27000193;C0094;Hugo Sousa Pereira;Particular;+351 933 671 567;hugo.pereira21@exemplo.pt;Email;Saúde;Allianz;723,37;795,71;Mensal;07/02/2027;06/06/2013;0;
-AG-27000194;C0095;Carla Vieira Ferreira;Particular;+351 912 384 810;carla.ferreira44@exemplo.pt;Email;Vida Crédito Habitação;Ageas Seguros;301,68;286,60;Anual;20/02/2027;29/08/2013;0;Comentou que o prémio subiu muito no ano passado
-AG-27000195;C0096;Rui Gonçalves Carvalho;Particular;+351 965 382 894;rui.carvalho8@exemplo.pt;Telefone;Automóvel;Ageas Seguros;736,41;758,50;Anual;18/01/2027;21/10/2013;0;
-AG-27000196;C0096;Rui Gonçalves Carvalho;Particular;+351 965 382 894;rui.carvalho8@exemplo.pt;Telefone;Vida Crédito Habitação;Ageas Seguros;550,73;556,24;Anual;29/03/2027;21/10/2013;0;
-AG-27000197;C0096;Rui Gonçalves Carvalho;Particular;+351 965 382 894;rui.carvalho8@exemplo.pt;Telefone;Multirriscos Habitação;Ageas Seguros;467,19;481,21;Anual;19/01/2027;21/10/2013;0;
-ZU-26000198;C0097;Ana Martins Neves;Particular;+351 966 627 678;ana.neves17@exemplo.pt;Email;Vida Crédito Habitação;Zurich;648,60;648,60;Anual;20/12/2026;30/08/2019;0;Trocou de carro em março
-ZU-27000199;C0097;Ana Martins Neves;Particular;+351 966 627 678;ana.neves17@exemplo.pt;Email;Acidentes Pessoais;Zurich;147,13;150,07;Mensal;05/04/2027;30/08/2019;0;
-AG-26000200;C0097;Ana Martins Neves;Particular;+351 966 627 678;ana.neves17@exemplo.pt;Email;Multirriscos Habitação;Ageas Seguros;129,66;133,55;Trimestral;30/11/2026;30/08/2019;3;
-CA-27000201;C0098;Gonçalo Neves Moreira;Particular;+351 933 201 518;goncalo.moreira62@exemplo.pt;Telefone;Vida Crédito Habitação;Caravela;534,79;550,83;Anual;06/01/2027;03/10/2023;1;Recebeu proposta de outra seguradora
-FI-27000202;C0098;Gonçalo Neves Moreira;Particular;+351 933 201 518;goncalo.moreira62@exemplo.pt;Telefone;Automóvel;Fidelidade;319,87;454,22;Semestral;22/03/2027;03/10/2023;3;
-AG-27000203;C0099;Talho Moderno Antunes Lda.;Empresa;+351 937 433 886;geral@talhomoderno99.exemplo.pt;Telefone;Acidentes de Trabalho;Ageas Seguros;2384,55;2384,55;Anual;21/02/2027;29/04/2020;0;
-AG-26000204;C0099;Talho Moderno Antunes Lda.;Empresa;+351 937 433 886;geral@talhomoderno99.exemplo.pt;Telefone;Responsabilidade Civil;Ageas Seguros;1110,28;1154,69;Anual;27/11/2026;29/04/2020;0;
-FI-27000205;C0100;Isabel Gomes Ribeiro;Particular;+351 935 494 647;isabel.ribeiro91@exemplo.pt;Email;Automóvel;Fidelidade;823,86;963,92;Mensal;13/04/2027;27/06/2018;1;
-AG-27000206;C0101;Cláudia Carvalho Vieira;Particular;+351 931 592 203;claudia.vieira7@exemplo.pt;Email;Multirriscos Habitação;Ageas Seguros;165,80;165,80;Mensal;10/03/2027;14/12/2022;1;
-CA-27000207;C0101;Cláudia Carvalho Vieira;Particular;+351 931 592 203;claudia.vieira7@exemplo.pt;Email;Automóvel;Caravela;351,52;369,10;Mensal;26/01/2027;14/12/2022;0;
-FI-27000208;C0101;Cláudia Carvalho Vieira;Particular;+351 931 592 203;claudia.vieira7@exemplo.pt;Email;Acidentes Pessoais;Fidelidade;109,34;109,34;Anual;09/06/2027;14/12/2022;0;
-AL-26000209;C0101;Cláudia Carvalho Vieira;Particular;+351 931 592 203;claudia.vieira7@exemplo.pt;Email;Vida Crédito Habitação;Allianz;758,62;758,62;Trimestral;29/11/2026;14/12/2022;0;
-AG-27000210;C0102;Susana Correia Mendes;Particular;+351 912 850 151;susana.mendes69@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;744,50;982,74;Trimestral;06/01/2027;20/11/2019;2;Trocou de carro em março
-AL-26000211;C0102;Susana Correia Mendes;Particular;+351 912 850 151;susana.mendes69@exemplo.pt;WhatsApp;Animais de Companhia;Allianz;242,94;257,52;Anual;24/12/2026;20/11/2019;0;
-AG-27000212;C0102;Susana Correia Mendes;Particular;+351 912 850 151;susana.mendes69@exemplo.pt;WhatsApp;Saúde;Ageas Seguros;996,06;1035,90;Anual;07/01/2027;20/11/2019;0;
-ZU-27000213;C0103;André Mendes Oliveira;Particular;+351 923 979 183;andre.oliveira19@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;246,00;253,38;Semestral;19/01/2027;19/03/2024;0;Recebeu proposta de outra seguradora
-CA-26000214;C0104;Ricardo Ferreira Rocha;Particular;+351 930 864 204;ricardo.rocha5@exemplo.pt;WhatsApp;Automóvel;Caravela;467,95;481,99;Anual;26/11/2026;17/09/2019;0;Pagamento por débito direto
-CA-26000215;C0105;Sérgio Cruz Marques;Particular;+351 916 644 708;sergio.marques35@exemplo.pt;Email;Automóvel;Caravela;775,33;775,33;Anual;27/12/2026;28/06/2014;0;
-AL-27000216;C0105;Sérgio Cruz Marques;Particular;+351 916 644 708;sergio.marques35@exemplo.pt;Email;Multirriscos Habitação;Allianz;262,10;272,58;Mensal;16/04/2027;28/06/2014;0;
-ZU-26000217;C0106;Teresa Ferreira Soares;Particular;+351 915 599 556;teresa.soares85@exemplo.pt;WhatsApp;Automóvel;Zurich;502,25;522,34;Trimestral;14/11/2026;18/02/2012;0;Pagamento por débito direto
-CA-27000218;C0107;Ricardo Santos Cruz;Particular;+351 911 776 517;ricardo.cruz55@exemplo.pt;Email;Saúde;Caravela;923,01;959,93;Anual;13/06/2027;19/08/2022;0;
-ZU-27000219;C0107;Ricardo Santos Cruz;Particular;+351 911 776 517;ricardo.cruz55@exemplo.pt;Email;Automóvel;Zurich;682,94;723,92;Mensal;01/04/2027;19/08/2022;0;
-ZU-27000220;C0107;Ricardo Santos Cruz;Particular;+351 911 776 517;ricardo.cruz55@exemplo.pt;Email;Multirriscos Habitação;Zurich;400,28;408,29;Anual;19/03/2027;19/08/2022;0;
-UN-26000221;C0108;João Coelho Ribeiro;Particular;+351 921 735 924;joao.ribeiro50@exemplo.pt;WhatsApp;Automóvel;Una Seguros;528,05;549,17;Anual;15/12/2026;01/03/2016;0;
-FI-26000222;C0109;Marta Cunha Soares;Particular;+351 911 744 380;marta.soares26@exemplo.pt;WhatsApp;Automóvel;Fidelidade;751,19;863,87;Mensal;11/12/2026;08/12/2024;1;
-FI-27000223;C0109;Marta Cunha Soares;Particular;+351 911 744 380;marta.soares26@exemplo.pt;WhatsApp;Saúde;Fidelidade;948,92;1072,28;Anual;06/01/2027;08/12/2024;0;
-FI-27000224;C0109;Marta Cunha Soares;Particular;+351 911 744 380;marta.soares26@exemplo.pt;WhatsApp;Vida Crédito Habitação;Fidelidade;849,11;866,09;Anual;25/03/2027;08/12/2024;0;
-FI-27000225;C0109;Marta Cunha Soares;Particular;+351 911 744 380;marta.soares26@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;202,65;202,65;Mensal;07/04/2027;08/12/2024;0;
-CA-26000226;C0110;André Monteiro Teixeira;Particular;+351 928 509 376;andre.teixeira65@exemplo.pt;WhatsApp;Automóvel;Caravela;919,66;947,25;Anual;01/12/2026;17/05/2024;0;Reclamou da demora no último sinistro
-UN-27000227;C0111;Hugo Ramos Rocha;Particular;+351 964 934 543;hugo.rocha3@exemplo.pt;WhatsApp;Automóvel;Una Seguros;753,41;798,61;Mensal;24/03/2027;21/04/2018;0;Filho começou a conduzir este ano
-CA-27000228;C0111;Hugo Ramos Rocha;Particular;+351 964 934 543;hugo.rocha3@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;222,06;235,38;Mensal;16/04/2027;21/04/2018;0;
-FI-27000229;C0112;Maria Gomes Ferreira;Particular;+351 932 573 248;maria.ferreira25@exemplo.pt;WhatsApp;Automóvel;Fidelidade;741,24;874,66;Trimestral;14/02/2027;12/09/2015;1;Recomendou-nos a um amigo
-FI-26000230;C0113;Beatriz Sousa Cruz;Particular;+351 914 334 102;beatriz.cruz61@exemplo.pt;Email;Multirriscos Habitação;Fidelidade;129,87;133,77;Mensal;09/12/2026;20/07/2024;3;Pagamento por débito direto
-FI-27000231;C0113;Beatriz Sousa Cruz;Particular;+351 914 334 102;beatriz.cruz61@exemplo.pt;Email;Animais de Companhia;Fidelidade;215,43;221,89;Semestral;16/04/2027;20/07/2024;0;
-FI-27000232;C0114;Filipe Marques Pinto;Particular;+351 969 629 506;filipe.pinto57@exemplo.pt;Email;Acidentes Pessoais;Fidelidade;64,98;67,58;Trimestral;21/05/2027;25/08/2023;0;
-AL-26000233;C0115;Raquel Pereira Cunha;Particular;+351 910 218 779;raquel.cunha26@exemplo.pt;Email;Automóvel;Allianz;402,18;434,35;Trimestral;22/11/2026;15/05/2022;0;
-AL-27000234;C0115;Raquel Pereira Cunha;Particular;+351 910 218 779;raquel.cunha26@exemplo.pt;Email;Animais de Companhia;Allianz;193,51;205,12;Anual;29/03/2027;15/05/2022;0;
-LU-26000235;C0116;Raquel Antunes Santos;Particular;+351 962 763 527;raquel.santos98@exemplo.pt;Email;Automóvel;Lusitania;679,65;672,85;Mensal;23/11/2026;13/11/2019;0;Pediu para comparar com seguro online
-AG-27000236;C0117;Construções Vale Moreira S.A.;Empresa;+351 931 351 156;geral@construcoesvale117.exemplo.pt;WhatsApp;Acidentes de Trabalho;Ageas Seguros;1795,64;1903,38;Anual;16/01/2027;26/03/2017;0;Muito satisfeito com o atendimento
-LU-26000237;C0118;Teresa Cunha Mendes;Particular;+351 960 233 816;teresa.mendes77@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;431,55;453,13;Mensal;06/12/2026;16/05/2015;0;Muito satisfeito com o atendimento
-AL-27000238;C0119;Rita Ferreira Pires;Particular;+351 918 677 891;rita.pires16@exemplo.pt;Email;Automóvel;Allianz;526,70;558,30;Mensal;30/01/2027;06/07/2017;0;Pagamento por débito direto
-ZU-27000239;C0119;Rita Ferreira Pires;Particular;+351 918 677 891;rita.pires16@exemplo.pt;Email;Multirriscos Habitação;Zurich;310,37;325,89;Trimestral;12/03/2027;06/07/2017;0;
-ZU-27000240;C0119;Rita Ferreira Pires;Particular;+351 918 677 891;rita.pires16@exemplo.pt;Email;Acidentes Pessoais;Zurich;141,83;150,34;Anual;11/01/2027;06/07/2017;0;
-LU-27000241;C0120;Bruno Rodrigues Ramos;Particular;+351 964 576 481;bruno.ramos10@exemplo.pt;Email;Acidentes Pessoais;Lusitania;178,10;187,00;Anual;22/03/2027;19/12/2017;0;
-LU-26000242;C0120;Bruno Rodrigues Ramos;Particular;+351 964 576 481;bruno.ramos10@exemplo.pt;Email;Saúde;Lusitania;971,51;1146,38;Semestral;16/12/2026;19/12/2017;1;
-UN-26000243;C0121;Talho Moderno Lopes Unipessoal Lda.;Empresa;+351 934 229 749;geral@talhomoderno121.exemplo.pt;Email;Responsabilidade Civil;Una Seguros;582,55;600,03;Trimestral;09/12/2026;31/01/2012;2;
-AG-26000244;C0121;Talho Moderno Lopes Unipessoal Lda.;Empresa;+351 934 229 749;geral@talhomoderno121.exemplo.pt;Email;Multirriscos Comercial;Ageas Seguros;1220,63;1257,25;Anual;14/11/2026;31/01/2012;2;
-UN-27000245;C0121;Talho Moderno Lopes Unipessoal Lda.;Empresa;+351 934 229 749;geral@talhomoderno121.exemplo.pt;Email;Frota Automóvel;Una Seguros;4411,54;4499,77;Mensal;25/01/2027;31/01/2012;0;
-CA-26000246;C0122;Catarina Ribeiro Ferreira;Particular;+351 930 338 680;catarina.ferreira99@exemplo.pt;Email;Automóvel;Caravela;309,58;321,96;Mensal;13/12/2026;21/11/2013;0;
-UN-27000247;C0122;Catarina Ribeiro Ferreira;Particular;+351 930 338 680;catarina.ferreira99@exemplo.pt;Email;Vida Crédito Habitação;Una Seguros;371,20;371,20;Anual;09/01/2027;21/11/2013;0;
-GE-26000248;C0123;Ricardo Gonçalves Correia;Particular;+351 926 321 164;ricardo.correia97@exemplo.pt;Telefone;Vida Crédito Habitação;Generali Tranquilidade;777,93;824,61;Mensal;27/11/2026;03/09/2023;0;
-ZU-27000249;C0124;Oficina Ribeiro Costa Lda.;Empresa;+351 969 938 980;geral@oficinaribeiro124.exemplo.pt;WhatsApp;Frota Automóvel;Zurich;2198,94;2462,81;Semestral;16/05/2027;26/10/2021;1;
-AL-27000250;C0124;Oficina Ribeiro Costa Lda.;Empresa;+351 969 938 980;geral@oficinaribeiro124.exemplo.pt;WhatsApp;Responsabilidade Civil;Allianz;602,64;626,75;Anual;05/02/2027;26/10/2021;0;
-LU-26000251;C0125;Mariana Reis Fernandes;Particular;+351 914 822 510;mariana.fernandes37@exemplo.pt;WhatsApp;Automóvel;Lusitania;528,92;772,22;Anual;27/12/2026;06/07/2021;3;
-GE-26000252;C0126;Maria Almeida Alves;Particular;+351 934 944 322;maria.alves57@exemplo.pt;WhatsApp;Automóvel;Generali Tranquilidade;620,69;633,10;Anual;25/12/2026;23/11/2020;0;
-GE-27000253;C0126;Maria Almeida Alves;Particular;+351 934 944 322;maria.alves57@exemplo.pt;WhatsApp;Multirriscos Habitação;Generali Tranquilidade;110,85;114,18;Mensal;07/03/2027;23/11/2020;0;
-LU-27000254;C0127;Gráfica Lisboa Teixeira S.A.;Empresa;+351 913 473 103;geral@graficalisboa127.exemplo.pt;Email;Frota Automóvel;Lusitania;5101,25;5713,40;Anual;03/02/2027;30/06/2017;1;Pagamento por débito direto
-ZU-27000255;C0128;Sérgio Pinto Moreira;Particular;+351 923 197 438;sergio.moreira25@exemplo.pt;WhatsApp;Saúde;Zurich;623,78;667,44;Mensal;11/05/2027;18/12/2023;2;
-UN-27000256;C0129;Pedro Silva Soares;Particular;+351 963 317 100;pedro.soares27@exemplo.pt;WhatsApp;Multirriscos Habitação;Una Seguros;211,94;224,66;Anual;28/01/2027;31/05/2015;1;
-LU-27000257;C0130;Hugo Moreira Ramos;Particular;+351 917 144 988;hugo.ramos12@exemplo.pt;Telefone;Acidentes Pessoais;Lusitania;179,43;179,43;Semestral;30/01/2027;11/01/2012;0;
-LU-26000258;C0130;Hugo Moreira Ramos;Particular;+351 917 144 988;hugo.ramos12@exemplo.pt;Telefone;Multirriscos Habitação;Lusitania;468,02;468,02;Mensal;12/12/2026;11/01/2012;1;
-LU-27000259;C0130;Hugo Moreira Ramos;Particular;+351 917 144 988;hugo.ramos12@exemplo.pt;Telefone;Automóvel;Lusitania;404,56;465,24;Anual;30/03/2027;11/01/2012;1;
-LU-27000260;C0131;Café Central Marques Lda.;Empresa;+351 910 291 543;geral@cafecentral131.exemplo.pt;Email;Responsabilidade Civil;Lusitania;1053,07;1053,07;Mensal;09/06/2027;02/03/2021;0;Recebeu proposta de outra seguradora
-UN-27000261;C0131;Café Central Marques Lda.;Empresa;+351 910 291 543;geral@cafecentral131.exemplo.pt;Email;Frota Automóvel;Una Seguros;7228,64;8312,94;Semestral;08/02/2027;02/03/2021;1;
-UN-27000262;C0132;Isabel Mendes Costa;Particular;+351 922 514 136;isabel.costa11@exemplo.pt;WhatsApp;Vida Crédito Habitação;Una Seguros;518,60;534,16;Anual;28/01/2027;29/02/2024;0;
-UN-27000263;C0132;Isabel Mendes Costa;Particular;+351 922 514 136;isabel.costa11@exemplo.pt;WhatsApp;Saúde;Una Seguros;509,07;534,52;Anual;28/02/2027;29/02/2024;0;
-UN-27000264;C0132;Isabel Mendes Costa;Particular;+351 922 514 136;isabel.costa11@exemplo.pt;WhatsApp;Automóvel;Una Seguros;813,50;894,85;Mensal;02/03/2027;29/02/2024;0;
-ZU-26000265;C0133;Paulo Cardoso Oliveira;Particular;+351 966 557 122;paulo.oliveira39@exemplo.pt;Telefone;Animais de Companhia;Zurich;183,17;190,50;Mensal;04/12/2026;01/03/2026;0;
-ZU-27000266;C0133;Paulo Cardoso Oliveira;Particular;+351 966 557 122;paulo.oliveira39@exemplo.pt;Telefone;Automóvel;Zurich;897,65;897,65;Anual;08/02/2027;01/03/2026;0;
-ZU-27000267;C0133;Paulo Cardoso Oliveira;Particular;+351 966 557 122;paulo.oliveira39@exemplo.pt;Telefone;Multirriscos Habitação;Zurich;332,76;346,07;Trimestral;31/05/2027;01/03/2026;0;
-AL-27000268;C0134;Filipe Soares Gonçalves;Particular;+351 938 748 415;filipe.goncalves27@exemplo.pt;WhatsApp;Automóvel;Allianz;372,40;398,47;Semestral;02/01/2027;16/12/2014;0;Pediu para comparar com seguro online
-LU-27000269;C0134;Filipe Soares Gonçalves;Particular;+351 938 748 415;filipe.goncalves27@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;248,05;248,05;Anual;22/01/2027;16/12/2014;0;
-LU-27000270;C0134;Filipe Soares Gonçalves;Particular;+351 938 748 415;filipe.goncalves27@exemplo.pt;WhatsApp;Saúde;Lusitania;345,44;355,80;Mensal;07/04/2027;16/12/2014;0;
-FI-26000271;C0135;André Mendes Vieira;Particular;+351 925 250 428;andre.vieira94@exemplo.pt;WhatsApp;Automóvel;Fidelidade;344,52;375,53;Semestral;29/11/2026;27/10/2020;0;
-ZU-27000272;C0135;André Mendes Vieira;Particular;+351 925 250 428;andre.vieira94@exemplo.pt;WhatsApp;Vida Crédito Habitação;Zurich;465,94;493,90;Mensal;30/03/2027;27/10/2020;0;
-UN-27000273;C0136;Helena Oliveira Simões;Particular;+351 933 855 603;helena.simoes99@exemplo.pt;WhatsApp;Acidentes Pessoais;Una Seguros;148,91;154,87;Anual;30/03/2027;21/03/2015;0;Muito satisfeito com o atendimento
-UN-27000274;C0136;Helena Oliveira Simões;Particular;+351 933 855 603;helena.simoes99@exemplo.pt;WhatsApp;Saúde;Una Seguros;363,60;429,05;Anual;13/02/2027;21/03/2015;1;
-LU-27000275;C0136;Helena Oliveira Simões;Particular;+351 933 855 603;helena.simoes99@exemplo.pt;WhatsApp;Automóvel;Lusitania;940,52;1025,17;Anual;16/01/2027;21/03/2015;0;
-UN-27000276;C0136;Helena Oliveira Simões;Particular;+351 933 855 603;helena.simoes99@exemplo.pt;WhatsApp;Multirriscos Habitação;Una Seguros;351,72;365,79;Mensal;23/01/2027;21/03/2015;0;
-FI-27000277;C0137;Susana Rodrigues Coelho;Particular;+351 921 671 790;susana.coelho13@exemplo.pt;Email;Vida Crédito Habitação;Fidelidade;624,35;624,35;Trimestral;20/05/2027;06/04/2014;0;
-FI-27000278;C0137;Susana Rodrigues Coelho;Particular;+351 921 671 790;susana.coelho13@exemplo.pt;Email;Automóvel;Fidelidade;715,06;715,06;Anual;07/04/2027;06/04/2014;0;
-LU-26000279;C0137;Susana Rodrigues Coelho;Particular;+351 921 671 790;susana.coelho13@exemplo.pt;Email;Multirriscos Habitação;Lusitania;172,22;177,39;Anual;19/12/2026;06/04/2014;0;
-GE-27000280;C0138;Carlos Correia Gomes;Particular;+351 925 373 226;carlos.gomes36@exemplo.pt;WhatsApp;Saúde;Generali Tranquilidade;1157,55;1250,15;Semestral;06/04/2027;07/03/2026;0;Cliente prefere contacto à tarde
-GE-27000281;C0138;Carlos Correia Gomes;Particular;+351 925 373 226;carlos.gomes36@exemplo.pt;WhatsApp;Acidentes Pessoais;Generali Tranquilidade;73,24;76,90;Mensal;06/01/2027;07/03/2026;0;
-FI-27000282;C0139;Filipe Cunha Martins;Particular;+351 917 804 438;filipe.martins86@exemplo.pt;WhatsApp;Automóvel;Fidelidade;850,36;807,84;Anual;29/05/2027;27/09/2017;0;Recomendou-nos a um amigo
-ZU-27000283;C0139;Filipe Cunha Martins;Particular;+351 917 804 438;filipe.martins86@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;222,28;231,17;Anual;04/04/2027;27/09/2017;1;
-FI-27000284;C0140;Inês Simões Mendes;Particular;+351 910 894 307;ines.mendes79@exemplo.pt;Telefone;Automóvel;Fidelidade;643,87;830,59;Anual;09/02/2027;17/02/2023;2;Pagamento por débito direto
-FI-27000285;C0140;Inês Simões Mendes;Particular;+351 910 894 307;ines.mendes79@exemplo.pt;Telefone;Saúde;Fidelidade;1371,78;1577,55;Anual;07/03/2027;17/02/2023;2;
-CA-27000286;C0141;Ana Teixeira Rocha;Particular;+351 914 672 907;ana.rocha23@exemplo.pt;Telefone;Multirriscos Habitação;Caravela;313,18;322,58;Anual;17/05/2027;15/06/2015;0;
-AG-26000287;C0142;Marta Simões Carvalho;Particular;+351 926 460 335;marta.carvalho75@exemplo.pt;WhatsApp;Multirriscos Habitação;Ageas Seguros;157,46;157,46;Semestral;14/12/2026;24/12/2020;0;Pagamento por débito direto
-LU-27000288;C0143;Cláudia Almeida Pereira;Particular;+351 937 309 488;claudia.pereira49@exemplo.pt;Email;Multirriscos Habitação;Lusitania;156,35;159,48;Trimestral;01/04/2027;09/01/2021;0;
-ZU-27000289;C0144;Helena Antunes Marques;Particular;+351 935 867 977;helena.marques56@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;415,43;415,43;Anual;12/03/2027;03/01/2020;1;
-UN-27000290;C0144;Helena Antunes Marques;Particular;+351 935 867 977;helena.marques56@exemplo.pt;WhatsApp;Automóvel;Una Seguros;648,47;752,23;Trimestral;06/02/2027;03/01/2020;1;
-AG-27000291;C0145;Café Central Correia Lda.;Empresa;+351 913 902 957;geral@cafecentral145.exemplo.pt;Email;Acidentes de Trabalho;Ageas Seguros;871,15;906,00;Semestral;20/04/2027;05/09/2018;0;
-AG-26000292;C0145;Café Central Correia Lda.;Empresa;+351 913 902 957;geral@cafecentral145.exemplo.pt;Email;Frota Automóvel;Ageas Seguros;6597,82;7587,49;Mensal;21/12/2026;05/09/2018;1;
-AG-26000293;C0145;Café Central Correia Lda.;Empresa;+351 913 902 957;geral@cafecentral145.exemplo.pt;Email;Responsabilidade Civil;Ageas Seguros;476,09;504,66;Anual;20/12/2026;05/09/2018;0;
-AG-27000294;C0146;Susana Rodrigues Moreira;Particular;+351 917 464 945;susana.moreira43@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;501,36;501,36;Semestral;19/03/2027;19/10/2022;0;
-AG-26000295;C0146;Susana Rodrigues Moreira;Particular;+351 917 464 945;susana.moreira43@exemplo.pt;WhatsApp;Saúde;Ageas Seguros;626,15;751,38;Anual;30/11/2026;19/10/2022;0;
-AG-27000296;C0146;Susana Rodrigues Moreira;Particular;+351 917 464 945;susana.moreira43@exemplo.pt;WhatsApp;Acidentes Pessoais;Ageas Seguros;66,89;68,23;Mensal;01/01/2027;19/10/2022;0;
-FI-27000297;C0147;Sofia Soares Alves;Particular;+351 937 941 190;sofia.alves26@exemplo.pt;WhatsApp;Vida Crédito Habitação;Fidelidade;446,06;459,44;Mensal;29/03/2027;04/07/2022;0;
-FI-26000298;C0148;André Alves Moreira;Particular;+351 935 857 725;andre.moreira55@exemplo.pt;Telefone;Multirriscos Habitação;Fidelidade;138,71;138,71;Anual;15/12/2026;28/11/2022;3;
-FI-27000299;C0148;André Alves Moreira;Particular;+351 935 857 725;andre.moreira55@exemplo.pt;Telefone;Saúde;Fidelidade;518,32;539,05;Anual;18/02/2027;28/11/2022;0;
-UN-27000300;C0149;Oficina Ribeiro Nunes S.A.;Empresa;+351 939 826 306;geral@oficinaribeiro149.exemplo.pt;Telefone;Acidentes de Trabalho;Una Seguros;1615,98;1664,46;Mensal;07/01/2027;08/03/2025;0;Pagamento por débito direto
-FI-27000301;C0150;Beatriz Gomes Oliveira;Particular;+351 927 456 987;beatriz.oliveira20@exemplo.pt;WhatsApp;Saúde;Fidelidade;578,49;647,91;Anual;12/01/2027;27/04/2024;0;Insatisfeito com a oficina convencionada
-FI-27000302;C0150;Beatriz Gomes Oliveira;Particular;+351 927 456 987;beatriz.oliveira20@exemplo.pt;WhatsApp;Automóvel;Fidelidade;645,10;754,77;Mensal;02/05/2027;27/04/2024;1;
+﻿Nº Apólice;ID Cliente;Cliente;Tipo Cliente;Telefone;Email;Canal Preferido;Ramo;Seguradora;Prémio Atual (€);Prémio Renovação (€);Fracionamento;Data Renovação;Cliente Desde;Sinistros 12M;Débitos Diretos Cancelados 12M;Notas
+AL-26000001;C0001;Susana Pereira Correia;Particular;+351 931 843 779;susana.correia45@exemplo.pt;Email;Vida Crédito Habitação;Allianz;647,37;679,74;Anual;12/12/2026;30/03/2012;1;0;Pediu para comparar com seguro online
+ZU-26000002;C0002;Hugo Lopes Mendes;Particular;+351 939 820 969;hugo.mendes12@exemplo.pt;WhatsApp;Automóvel;Zurich;427,32;517,06;Mensal;09/12/2026;08/08/2019;1;0;Mudou de casa recentemente
+AL-27000003;C0003;João Oliveira Vieira;Particular;+351 924 316 722;joao.vieira62@exemplo.pt;Telefone;Automóvel;Allianz;392,55;427,88;Semestral;21/02/2027;22/03/2016;0;0;
+AL-27000004;C0003;João Oliveira Vieira;Particular;+351 924 316 722;joao.vieira62@exemplo.pt;Telefone;Multirriscos Habitação;Allianz;269,93;286,13;Mensal;23/02/2027;22/03/2016;0;2;
+AL-27000005;C0003;João Oliveira Vieira;Particular;+351 924 316 722;joao.vieira62@exemplo.pt;Telefone;Vida Crédito Habitação;Allianz;481,86;481,86;Mensal;10/02/2027;22/03/2016;0;0;
+GE-26000006;C0004;Luís Mendes Lopes;Particular;+351 933 133 417;luis.lopes60@exemplo.pt;Email;Automóvel;Generali Tranquilidade;372,34;383,51;Anual;02/12/2026;07/04/2019;0;0;
+LU-27000007;C0005;Mariana Monteiro Ribeiro;Particular;+351 963 655 500;mariana.ribeiro64@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;455,36;455,36;Anual;08/01/2027;25/01/2013;0;0;
+FI-27000008;C0006;Helena Ferreira Lopes;Particular;+351 930 475 934;helena.lopes83@exemplo.pt;WhatsApp;Automóvel;Fidelidade;603,02;603,02;Trimestral;03/02/2027;18/01/2017;0;0;
+FI-26000009;C0006;Helena Ferreira Lopes;Particular;+351 930 475 934;helena.lopes83@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;219,89;219,89;Trimestral;02/12/2026;18/01/2017;0;0;
+AG-27000010;C0006;Helena Ferreira Lopes;Particular;+351 930 475 934;helena.lopes83@exemplo.pt;WhatsApp;Vida Crédito Habitação;Ageas Seguros;870,56;870,56;Anual;20/02/2027;18/01/2017;0;0;
+FI-26000011;C0007;Talho Moderno Pereira Unipessoal Lda.;Empresa;+351 932 329 963;geral@talhomoderno7.exemplo.pt;WhatsApp;Frota Automóvel;Fidelidade;5626,38;5626,38;Anual;14/11/2026;23/09/2024;0;0;
+FI-27000012;C0007;Talho Moderno Pereira Unipessoal Lda.;Empresa;+351 932 329 963;geral@talhomoderno7.exemplo.pt;WhatsApp;Multirriscos Comercial;Fidelidade;1174,52;1174,52;Semestral;17/02/2027;23/09/2024;0;0;
+GE-26000013;C0008;Carla Vieira Gonçalves;Particular;+351 938 811 830;carla.goncalves85@exemplo.pt;WhatsApp;Animais de Companhia;Generali Tranquilidade;243,81;251,12;Anual;19/12/2026;13/08/2016;0;0;
+GE-26000014;C0008;Carla Vieira Gonçalves;Particular;+351 938 811 830;carla.goncalves85@exemplo.pt;WhatsApp;Multirriscos Habitação;Generali Tranquilidade;378,09;393,21;Anual;19/11/2026;13/08/2016;0;0;
+GE-27000015;C0008;Carla Vieira Gonçalves;Particular;+351 938 811 830;carla.goncalves85@exemplo.pt;WhatsApp;Vida Crédito Habitação;Generali Tranquilidade;352,90;352,90;Anual;16/01/2027;13/08/2016;0;0;
+UN-27000016;C0009;Talho Moderno Simões Lda.;Empresa;+351 930 488 692;geral@talhomoderno9.exemplo.pt;Email;Acidentes de Trabalho;Una Seguros;1721,80;1980,07;Mensal;07/04/2027;29/09/2021;1;0;
+UN-27000017;C0009;Talho Moderno Simões Lda.;Empresa;+351 930 488 692;geral@talhomoderno9.exemplo.pt;Email;Multirriscos Comercial;Una Seguros;552,96;586,14;Trimestral;05/01/2027;29/09/2021;1;0;
+FI-27000018;C0010;Padaria Estrela Marques Unipessoal Lda.;Empresa;+351 963 283 122;geral@padariaestrela10.exemplo.pt;Email;Responsabilidade Civil;Fidelidade;730,29;752,20;Mensal;13/02/2027;16/02/2016;0;0;
+FI-27000019;C0010;Padaria Estrela Marques Unipessoal Lda.;Empresa;+351 963 283 122;geral@padariaestrela10.exemplo.pt;Email;Acidentes de Trabalho;Fidelidade;3065,26;3157,22;Anual;19/01/2027;16/02/2016;0;0;
+AG-26000020;C0011;Isabel Nunes Silva;Particular;+351 934 329 131;isabel.silva62@exemplo.pt;Email;Acidentes Pessoais;Ageas Seguros;182,72;191,86;Anual;30/11/2026;05/03/2022;0;0;Muito satisfeito com o atendimento
+AG-27000021;C0012;Cláudia Carvalho Ramos;Particular;+351 937 105 933;claudia.ramos86@exemplo.pt;Telefone;Saúde;Ageas Seguros;1305,88;1540,94;Semestral;27/05/2027;01/07/2022;0;1;
+ZU-27000022;C0013;Mariana Soares Ramos;Particular;+351 964 509 803;mariana.ramos24@exemplo.pt;WhatsApp;Automóvel;Zurich;479,13;608,50;Anual;28/04/2027;08/05/2025;2;0;Perguntou se havia opções mais baratas
+AL-26000023;C0014;António Rodrigues Silva;Particular;+351 965 183 264;antonio.silva57@exemplo.pt;Telefone;Automóvel;Allianz;501,21;541,31;Anual;27/11/2026;25/06/2015;0;0;
+AL-27000024;C0015;Cláudia Monteiro Oliveira;Particular;+351 936 995 302;claudia.oliveira78@exemplo.pt;Email;Automóvel;Allianz;575,89;679,55;Trimestral;06/06/2027;05/11/2016;1;0;Mudou de casa recentemente
+ZU-27000025;C0015;Cláudia Monteiro Oliveira;Particular;+351 936 995 302;claudia.oliveira78@exemplo.pt;Email;Animais de Companhia;Zurich;98,83;98,83;Anual;06/02/2027;05/11/2016;0;0;
+ZU-27000026;C0015;Cláudia Monteiro Oliveira;Particular;+351 936 995 302;claudia.oliveira78@exemplo.pt;Email;Multirriscos Habitação;Zurich;298,47;310,41;Anual;28/01/2027;05/11/2016;3;0;
+GE-27000027;C0016;Transportes Norte Alves Lda.;Empresa;+351 917 150 786;geral@transportesnorte16.exemplo.pt;Email;Multirriscos Comercial;Generali Tranquilidade;2597,83;2675,76;Semestral;24/03/2027;20/07/2025;0;0;
+ZU-26000028;C0017;Cláudia Almeida Cruz;Particular;+351 939 176 744;claudia.cruz9@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;231,24;242,80;Mensal;23/11/2026;22/11/2013;0;1;
+FI-27000029;C0017;Cláudia Almeida Cruz;Particular;+351 939 176 744;claudia.cruz9@exemplo.pt;WhatsApp;Saúde;Fidelidade;1117,87;1330,27;Anual;02/06/2027;22/11/2013;0;0;
+FI-27000030;C0018;Gonçalo Pereira Vieira;Particular;+351 938 232 288;goncalo.vieira27@exemplo.pt;WhatsApp;Animais de Companhia;Fidelidade;152,31;161,45;Mensal;27/02/2027;04/09/2020;0;0;Mudou de casa recentemente
+AL-26000031;C0019;Rui Pereira Marques;Particular;+351 910 523 809;rui.marques84@exemplo.pt;Email;Automóvel;Allianz;651,21;664,23;Anual;25/12/2026;12/01/2020;0;0;Insatisfeito com a oficina convencionada
+CA-26000032;C0019;Rui Pereira Marques;Particular;+351 910 523 809;rui.marques84@exemplo.pt;Email;Multirriscos Habitação;Caravela;285,77;294,34;Mensal;25/11/2026;12/01/2020;0;0;
+CA-27000033;C0019;Rui Pereira Marques;Particular;+351 910 523 809;rui.marques84@exemplo.pt;Email;Saúde;Caravela;944,41;944,41;Semestral;25/05/2027;12/01/2020;0;0;
+CA-27000034;C0020;Ana Alves Soares;Particular;+351 918 643 428;ana.soares95@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;357,85;379,32;Anual;21/02/2027;27/05/2019;0;0;
+ZU-27000035;C0021;Paulo Soares Almeida;Particular;+351 930 660 823;paulo.almeida56@exemplo.pt;Email;Automóvel;Zurich;278,84;292,78;Anual;11/06/2027;13/03/2018;0;0;
+ZU-27000036;C0021;Paulo Soares Almeida;Particular;+351 930 660 823;paulo.almeida56@exemplo.pt;Email;Multirriscos Habitação;Zurich;159,98;166,38;Anual;27/04/2027;13/03/2018;0;0;
+CA-27000037;C0022;Café Central Gomes S.A.;Empresa;+351 927 132 283;geral@cafecentral22.exemplo.pt;Telefone;Frota Automóvel;Caravela;3127,63;3440,39;Semestral;29/01/2027;21/08/2015;0;0;Perguntou se havia opções mais baratas
+ZU-26000038;C0022;Café Central Gomes S.A.;Empresa;+351 927 132 283;geral@cafecentral22.exemplo.pt;Telefone;Responsabilidade Civil;Zurich;215,27;226,03;Anual;12/12/2026;21/08/2015;1;0;
+AL-27000039;C0022;Café Central Gomes S.A.;Empresa;+351 927 132 283;geral@cafecentral22.exemplo.pt;Telefone;Multirriscos Comercial;Allianz;854,11;879,73;Anual;12/05/2027;21/08/2015;0;0;
+ZU-26000040;C0023;Bruno Silva Santos;Particular;+351 938 595 300;bruno.santos12@exemplo.pt;WhatsApp;Automóvel;Zurich;357,76;379,23;Anual;22/11/2026;20/10/2015;0;0;Pagamento por débito direto
+AL-27000041;C0023;Bruno Silva Santos;Particular;+351 938 595 300;bruno.santos12@exemplo.pt;WhatsApp;Multirriscos Habitação;Allianz;371,70;353,11;Anual;10/01/2027;20/10/2015;0;0;
+AL-27000042;C0024;Sérgio Nunes Santos;Particular;+351 930 627 694;sergio.santos62@exemplo.pt;Email;Multirriscos Habitação;Allianz;169,50;177,97;Mensal;10/04/2027;06/01/2018;2;0;
+AL-27000043;C0024;Sérgio Nunes Santos;Particular;+351 930 627 694;sergio.santos62@exemplo.pt;Email;Vida Crédito Habitação;Allianz;469,21;478,59;Anual;04/03/2027;06/01/2018;0;0;
+AL-27000044;C0024;Sérgio Nunes Santos;Particular;+351 930 627 694;sergio.santos62@exemplo.pt;Email;Automóvel;Allianz;246,83;251,77;Anual;15/02/2027;06/01/2018;0;0;
+AL-27000045;C0024;Sérgio Nunes Santos;Particular;+351 930 627 694;sergio.santos62@exemplo.pt;Email;Saúde;Allianz;1170,43;1334,29;Anual;21/03/2027;06/01/2018;0;0;
+UN-27000046;C0025;Transportes Norte Mendes Unipessoal Lda.;Empresa;+351 911 688 680;geral@transportesnorte25.exemplo.pt;WhatsApp;Multirriscos Comercial;Una Seguros;1917,12;1993,80;Mensal;10/03/2027;09/10/2012;1;0;Tem crédito habitação no Millennium
+UN-26000047;C0025;Transportes Norte Mendes Unipessoal Lda.;Empresa;+351 911 688 680;geral@transportesnorte25.exemplo.pt;WhatsApp;Acidentes de Trabalho;Una Seguros;1416,04;1784,21;Anual;18/12/2026;09/10/2012;2;0;
+UN-26000048;C0025;Transportes Norte Mendes Unipessoal Lda.;Empresa;+351 911 688 680;geral@transportesnorte25.exemplo.pt;WhatsApp;Frota Automóvel;Una Seguros;1892,58;1911,51;Semestral;24/12/2026;09/10/2012;0;2;
+ZU-27000049;C0026;António Ribeiro Alves;Particular;+351 921 105 944;antonio.alves12@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;421,86;447,17;Anual;20/05/2027;11/10/2025;0;0;Comentou que o prémio subiu muito no ano passado
+ZU-26000050;C0026;António Ribeiro Alves;Particular;+351 921 105 944;antonio.alves12@exemplo.pt;WhatsApp;Saúde;Zurich;837,16;929,25;Semestral;20/12/2026;11/10/2025;0;0;
+ZU-27000051;C0026;António Ribeiro Alves;Particular;+351 921 105 944;antonio.alves12@exemplo.pt;WhatsApp;Animais de Companhia;Zurich;150,51;150,51;Anual;15/03/2027;11/10/2025;0;0;
+CA-26000052;C0027;Carlos Pires Carvalho;Particular;+351 912 364 950;carlos.carvalho37@exemplo.pt;Email;Vida Crédito Habitação;Caravela;401,57;417,63;Anual;25/11/2026;19/02/2012;0;0;
+CA-27000053;C0028;Hugo Rocha Carvalho;Particular;+351 919 310 561;hugo.carvalho26@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;335,62;345,69;Mensal;06/01/2027;04/04/2026;0;2;Trocou de carro em março
+LU-27000054;C0029;Paulo Carvalho Reis;Particular;+351 919 165 233;paulo.reis14@exemplo.pt;Telefone;Multirriscos Habitação;Lusitania;473,07;487,26;Mensal;26/01/2027;26/05/2021;0;0;
+LU-27000055;C0029;Paulo Carvalho Reis;Particular;+351 919 165 233;paulo.reis14@exemplo.pt;Telefone;Saúde;Lusitania;931,26;996,45;Anual;14/04/2027;26/05/2021;1;0;
+CA-27000056;C0030;Clínica Sorriso Vieira S.A.;Empresa;+351 932 741 346;geral@clinicasorriso30.exemplo.pt;Email;Frota Automóvel;Caravela;2321,83;2368,27;Trimestral;10/03/2027;31/08/2022;0;0;Trocou de carro em março
+AT-26000057;C0031;Isabel Cunha Coelho;Particular;+351 920 658 767;isabel.coelho70@exemplo.pt;WhatsApp;Automóvel;Atlântida Seguros;325,18;373,96;Mensal;25/12/2026;25/09/2025;1;2;Pediu para comparar com seguro online
+AG-27000058;C0032;António Gonçalves Ramos;Particular;+351 922 684 876;antonio.ramos85@exemplo.pt;WhatsApp;Multirriscos Habitação;Ageas Seguros;479,86;479,86;Semestral;09/01/2027;17/08/2015;0;0;
+AG-27000059;C0032;António Gonçalves Ramos;Particular;+351 922 684 876;antonio.ramos85@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;892,37;892,37;Anual;06/06/2027;17/08/2015;0;0;
+AG-27000060;C0033;Helena Costa Gomes;Particular;+351 915 764 172;helena.gomes60@exemplo.pt;WhatsApp;Saúde;Ageas Seguros;1087,63;1185,52;Anual;15/04/2027;07/01/2018;0;0;Insatisfeito com a oficina convencionada
+AG-26000061;C0034;Sara Pinto Lopes;Particular;+351 911 229 150;sara.lopes46@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;853,09;955,46;Anual;29/11/2026;13/07/2016;1;0;
+AG-27000062;C0034;Sara Pinto Lopes;Particular;+351 911 229 150;sara.lopes46@exemplo.pt;WhatsApp;Multirriscos Habitação;Ageas Seguros;134,74;134,74;Mensal;01/01/2027;13/07/2016;1;0;
+AG-26000063;C0035;Padaria Estrela Correia Unipessoal Lda.;Empresa;+351 968 307 415;geral@padariaestrela35.exemplo.pt;WhatsApp;Responsabilidade Civil;Ageas Seguros;515,11;504,81;Anual;30/12/2026;19/04/2016;0;0;
+LU-27000064;C0035;Padaria Estrela Correia Unipessoal Lda.;Empresa;+351 968 307 415;geral@padariaestrela35.exemplo.pt;WhatsApp;Acidentes de Trabalho;Lusitania;642,73;726,28;Trimestral;07/03/2027;19/04/2016;1;0;
+LU-27000065;C0036;Rui Pereira Gomes;Particular;+351 963 130 703;rui.gomes20@exemplo.pt;Email;Automóvel;Lusitania;725,72;762,01;Trimestral;28/03/2027;22/07/2026;0;0;
+LU-26000066;C0036;Rui Pereira Gomes;Particular;+351 963 130 703;rui.gomes20@exemplo.pt;Email;Vida Crédito Habitação;Lusitania;808,35;840,68;Trimestral;28/11/2026;22/07/2026;1;0;
+LU-26000067;C0036;Rui Pereira Gomes;Particular;+351 963 130 703;rui.gomes20@exemplo.pt;Email;Multirriscos Habitação;Lusitania;319,59;329,18;Anual;14/11/2026;22/07/2026;0;0;
+FI-27000068;C0036;Rui Pereira Gomes;Particular;+351 963 130 703;rui.gomes20@exemplo.pt;Email;Acidentes Pessoais;Fidelidade;150,25;159,27;Anual;15/04/2027;22/07/2026;0;0;
+UN-26000069;C0037;Gonçalo Sousa Ramos;Particular;+351 963 542 382;goncalo.ramos7@exemplo.pt;Telefone;Automóvel;Una Seguros;437,23;450,35;Trimestral;22/12/2026;30/08/2024;0;0;
+AL-27000070;C0037;Gonçalo Sousa Ramos;Particular;+351 963 542 382;goncalo.ramos7@exemplo.pt;Telefone;Multirriscos Habitação;Allianz;319,68;329,27;Mensal;09/06/2027;30/08/2024;1;0;
+CA-27000071;C0037;Gonçalo Sousa Ramos;Particular;+351 963 542 382;goncalo.ramos7@exemplo.pt;Telefone;Vida Crédito Habitação;Caravela;235,72;235,72;Mensal;13/01/2027;30/08/2024;0;0;
+FI-27000072;C0038;Rui Almeida Pereira;Particular;+351 929 501 358;rui.pereira27@exemplo.pt;Email;Automóvel;Fidelidade;545,15;583,31;Anual;03/01/2027;11/06/2022;1;0;
+FI-27000073;C0039;Helena Ferreira Carvalho;Particular;+351 919 328 283;helena.carvalho3@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;183,11;183,11;Anual;02/03/2027;07/10/2015;0;0;Recomendou-nos a um amigo
+AG-26000074;C0039;Helena Ferreira Carvalho;Particular;+351 919 328 283;helena.carvalho3@exemplo.pt;WhatsApp;Vida Crédito Habitação;Ageas Seguros;597,58;633,43;Anual;16/11/2026;07/10/2015;0;0;
+AG-26000075;C0039;Helena Ferreira Carvalho;Particular;+351 919 328 283;helena.carvalho3@exemplo.pt;WhatsApp;Saúde;Ageas Seguros;367,87;367,87;Anual;24/12/2026;07/10/2015;0;0;
+AG-27000076;C0039;Helena Ferreira Carvalho;Particular;+351 919 328 283;helena.carvalho3@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;845,88;871,26;Semestral;15/01/2027;07/10/2015;0;1;
+AG-26000077;C0040;Paulo Costa Santos;Particular;+351 929 932 789;paulo.santos97@exemplo.pt;Email;Multirriscos Habitação;Ageas Seguros;113,29;113,29;Trimestral;19/12/2026;06/01/2025;2;0;Insatisfeito com a oficina convencionada
+AG-27000078;C0040;Paulo Costa Santos;Particular;+351 929 932 789;paulo.santos97@exemplo.pt;Email;Automóvel;Ageas Seguros;581,15;604,40;Anual;04/04/2027;06/01/2025;0;0;
+AL-27000079;C0040;Paulo Costa Santos;Particular;+351 929 932 789;paulo.santos97@exemplo.pt;Email;Acidentes Pessoais;Allianz;89,13;93,59;Trimestral;07/06/2027;06/01/2025;0;0;
+LU-26000080;C0041;Luís Gonçalves Rodrigues;Particular;+351 911 683 981;luis.rodrigues82@exemplo.pt;Telefone;Automóvel;Lusitania;528,93;539,51;Anual;18/12/2026;30/08/2016;0;0;
+UN-26000081;C0041;Luís Gonçalves Rodrigues;Particular;+351 911 683 981;luis.rodrigues82@exemplo.pt;Telefone;Multirriscos Habitação;Una Seguros;142,79;147,07;Anual;19/12/2026;30/08/2016;0;0;
+LU-27000082;C0041;Luís Gonçalves Rodrigues;Particular;+351 911 683 981;luis.rodrigues82@exemplo.pt;Telefone;Vida Crédito Habitação;Lusitania;315,72;315,72;Anual;12/05/2027;30/08/2016;1;0;
+LU-27000083;C0042;Hugo Cardoso Gomes;Particular;+351 969 591 880;hugo.gomes98@exemplo.pt;Telefone;Multirriscos Habitação;Lusitania;273,82;273,82;Mensal;14/06/2027;22/11/2014;1;0;
+ZU-27000084;C0043;Talho Moderno Monteiro S.A.;Empresa;+351 966 173 717;geral@talhomoderno43.exemplo.pt;WhatsApp;Responsabilidade Civil;Zurich;650,12;682,63;Anual;13/06/2027;08/06/2020;0;0;
+ZU-26000085;C0043;Talho Moderno Monteiro S.A.;Empresa;+351 966 173 717;geral@talhomoderno43.exemplo.pt;WhatsApp;Frota Automóvel;Zurich;2217,44;2217,44;Mensal;17/12/2026;08/06/2020;0;0;
+LU-26000086;C0044;Inês Almeida Fernandes;Particular;+351 922 160 462;ines.fernandes22@exemplo.pt;WhatsApp;Automóvel;Lusitania;698,23;726,16;Anual;27/11/2026;06/11/2014;0;0;Recebeu proposta de outra seguradora
+ZU-27000087;C0045;Helena Cardoso Almeida;Particular;+351 919 133 342;helena.almeida38@exemplo.pt;WhatsApp;Saúde;Zurich;699,23;699,23;Mensal;05/01/2027;26/11/2025;0;0;Recomendou-nos a um amigo
+ZU-27000088;C0046;Pedro Costa Simões;Particular;+351 963 396 360;pedro.simoes57@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;271,06;287,32;Mensal;13/02/2027;12/12/2012;0;2;Mudou de casa recentemente
+LU-27000089;C0046;Pedro Costa Simões;Particular;+351 963 396 360;pedro.simoes57@exemplo.pt;WhatsApp;Automóvel;Lusitania;629,84;648,74;Mensal;28/04/2027;12/12/2012;0;0;
+FI-27000090;C0046;Pedro Costa Simões;Particular;+351 963 396 360;pedro.simoes57@exemplo.pt;WhatsApp;Saúde;Fidelidade;1039,58;1216,31;Mensal;21/02/2027;12/12/2012;0;2;
+ZU-27000091;C0047;Tiago Cruz Pires;Particular;+351 915 177 454;tiago.pires69@exemplo.pt;WhatsApp;Automóvel;Zurich;264,83;264,83;Mensal;08/05/2027;25/05/2014;0;0;Pediu para comparar com seguro online
+FI-26000092;C0047;Tiago Cruz Pires;Particular;+351 915 177 454;tiago.pires69@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;289,75;298,44;Anual;10/12/2026;25/05/2014;0;0;
+FI-27000093;C0048;António Pereira Monteiro;Particular;+351 963 836 660;antonio.monteiro74@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;196,86;202,77;Semestral;20/05/2027;24/01/2012;0;0;
+FI-27000094;C0048;António Pereira Monteiro;Particular;+351 963 836 660;antonio.monteiro74@exemplo.pt;WhatsApp;Automóvel;Fidelidade;641,89;641,89;Anual;06/01/2027;24/01/2012;0;0;
+FI-27000095;C0049;Maria Almeida Alves;Particular;+351 921 863 170;maria.alves41@exemplo.pt;Email;Automóvel;Fidelidade;442,45;455,72;Trimestral;26/05/2027;20/10/2023;0;0;Tem crédito habitação no Millennium
+FI-27000096;C0049;Maria Almeida Alves;Particular;+351 921 863 170;maria.alves41@exemplo.pt;Email;Acidentes Pessoais;Fidelidade;160,43;163,64;Trimestral;13/02/2027;20/10/2023;0;0;
+FI-27000097;C0049;Maria Almeida Alves;Particular;+351 921 863 170;maria.alves41@exemplo.pt;Email;Vida Crédito Habitação;Fidelidade;658,81;678,57;Trimestral;06/05/2027;20/10/2023;0;0;
+LU-27000098;C0050;Ana Gomes Reis;Particular;+351 961 238 645;ana.reis29@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;387,91;407,31;Anual;14/02/2027;13/03/2026;0;0;
+LU-27000099;C0051;Transportes Norte Mendes S.A.;Empresa;+351 939 391 997;geral@transportesnorte51.exemplo.pt;Email;Acidentes de Trabalho;Lusitania;957,92;1005,82;Semestral;19/03/2027;08/02/2012;0;0;
+ZU-27000100;C0052;André Coelho Ramos;Particular;+351 924 906 428;andre.ramos36@exemplo.pt;WhatsApp;Vida Crédito Habitação;Zurich;674,04;694,26;Anual;29/01/2027;16/10/2016;0;0;
+ZU-27000101;C0052;André Coelho Ramos;Particular;+351 924 906 428;andre.ramos36@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;162,64;162,64;Anual;08/04/2027;16/10/2016;0;0;
+FI-27000102;C0053;Paulo Moreira Oliveira;Particular;+351 923 137 915;paulo.oliveira52@exemplo.pt;Email;Vida Crédito Habitação;Fidelidade;218,08;218,08;Trimestral;11/01/2027;03/10/2020;0;0;
+ZU-27000103;C0054;Fernando Costa Mendes;Particular;+351 927 408 379;fernando.mendes81@exemplo.pt;Email;Multirriscos Habitação;Zurich;398,66;410,62;Anual;29/01/2027;20/10/2016;1;0;
+ZU-27000104;C0054;Fernando Costa Mendes;Particular;+351 927 408 379;fernando.mendes81@exemplo.pt;Email;Vida Crédito Habitação;Zurich;235,32;235,32;Anual;14/06/2027;20/10/2016;0;0;
+ZU-27000105;C0054;Fernando Costa Mendes;Particular;+351 927 408 379;fernando.mendes81@exemplo.pt;Email;Automóvel;Zurich;349,20;356,18;Mensal;15/03/2027;20/10/2016;0;0;
+AG-26000106;C0055;Farmácia Nova Ribeiro S.A.;Empresa;+351 964 842 555;geral@farmacianova55.exemplo.pt;WhatsApp;Frota Automóvel;Ageas Seguros;6753,75;7901,89;Mensal;01/12/2026;02/10/2013;1;0;Tem crédito habitação no Millennium
+AG-27000107;C0055;Farmácia Nova Ribeiro S.A.;Empresa;+351 964 842 555;geral@farmacianova55.exemplo.pt;WhatsApp;Responsabilidade Civil;Ageas Seguros;425,83;438,60;Anual;12/01/2027;02/10/2013;2;0;
+LU-27000108;C0056;Catarina Martins Mendes;Particular;+351 969 483 839;catarina.mendes52@exemplo.pt;WhatsApp;Saúde;Lusitania;339,32;369,86;Semestral;10/02/2027;21/01/2012;0;0;Tem crédito habitação no Millennium
+ZU-27000109;C0057;Marta Carvalho Correia;Particular;+351 937 501 745;marta.correia87@exemplo.pt;WhatsApp;Automóvel;Zurich;272,56;310,72;Anual;28/01/2027;06/01/2023;1;0;Pagamento por débito direto
+LU-27000110;C0057;Marta Carvalho Correia;Particular;+351 937 501 745;marta.correia87@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;175,95;179,47;Semestral;03/04/2027;06/01/2023;1;0;
+AL-27000111;C0058;Restaurante O Lagar Vieira Lda.;Empresa;+351 961 341 559;geral@restauranteolagar58.exemplo.pt;WhatsApp;Responsabilidade Civil;Allianz;1178,06;1248,74;Mensal;22/02/2027;15/09/2016;0;0;Tem crédito habitação no Millennium
+UN-27000112;C0059;Mariana Pereira Teixeira;Particular;+351 966 347 400;mariana.teixeira16@exemplo.pt;WhatsApp;Vida Crédito Habitação;Una Seguros;494,53;524,20;Mensal;27/04/2027;16/05/2016;1;0;Trocou de carro em março
+FI-27000113;C0059;Mariana Pereira Teixeira;Particular;+351 966 347 400;mariana.teixeira16@exemplo.pt;WhatsApp;Automóvel;Fidelidade;478,56;492,92;Anual;23/04/2027;16/05/2016;0;0;
+UN-27000114;C0060;Sérgio Nunes Rodrigues;Particular;+351 967 248 280;sergio.rodrigues73@exemplo.pt;WhatsApp;Acidentes Pessoais;Una Seguros;193,84;201,59;Mensal;10/02/2027;24/11/2014;0;0;
+UN-26000115;C0060;Sérgio Nunes Rodrigues;Particular;+351 967 248 280;sergio.rodrigues73@exemplo.pt;WhatsApp;Automóvel;Una Seguros;437,30;489,78;Anual;30/12/2026;24/11/2014;1;0;
+LU-26000116;C0061;Raquel Correia Oliveira;Particular;+351 923 415 920;raquel.oliveira68@exemplo.pt;Telefone;Vida Crédito Habitação;Lusitania;558,46;591,97;Anual;05/12/2026;15/09/2014;0;0;
+LU-27000117;C0061;Raquel Correia Oliveira;Particular;+351 923 415 920;raquel.oliveira68@exemplo.pt;Telefone;Automóvel;Lusitania;672,32;685,77;Anual;09/01/2027;15/09/2014;0;0;
+LU-27000118;C0061;Raquel Correia Oliveira;Particular;+351 923 415 920;raquel.oliveira68@exemplo.pt;Telefone;Multirriscos Habitação;Lusitania;396,63;408,53;Anual;23/02/2027;15/09/2014;0;0;
+AG-27000119;C0061;Raquel Correia Oliveira;Particular;+351 923 415 920;raquel.oliveira68@exemplo.pt;Telefone;Saúde;Ageas Seguros;793,26;959,84;Mensal;10/01/2027;15/09/2014;1;0;
+FI-27000120;C0062;Manuel Moreira Antunes;Particular;+351 961 396 553;manuel.antunes86@exemplo.pt;WhatsApp;Automóvel;Fidelidade;798,52;926,28;Semestral;02/06/2027;04/12/2017;1;0;
+FI-27000121;C0063;Diogo Ramos Almeida;Particular;+351 933 527 231;diogo.almeida44@exemplo.pt;Telefone;Automóvel;Fidelidade;428,88;450,32;Mensal;21/04/2027;05/04/2012;0;0;Filho começou a conduzir este ano
+FI-27000122;C0063;Diogo Ramos Almeida;Particular;+351 933 527 231;diogo.almeida44@exemplo.pt;Telefone;Saúde;Fidelidade;746,65;881,05;Mensal;30/04/2027;05/04/2012;0;0;
+CA-26000123;C0064;Nuno Monteiro Soares;Particular;+351 926 999 556;nuno.soares70@exemplo.pt;WhatsApp;Acidentes Pessoais;Caravela;160,55;160,55;Mensal;25/11/2026;14/09/2021;0;0;Reclamou da demora no último sinistro
+ZU-27000124;C0065;Tiago Ribeiro Monteiro;Particular;+351 913 189 304;tiago.monteiro75@exemplo.pt;Email;Multirriscos Habitação;Zurich;213,94;213,94;Semestral;19/02/2027;25/09/2021;3;0;
+ZU-27000125;C0065;Tiago Ribeiro Monteiro;Particular;+351 913 189 304;tiago.monteiro75@exemplo.pt;Email;Vida Crédito Habitação;Zurich;655,28;674,94;Mensal;20/02/2027;25/09/2021;0;0;
+LU-27000126;C0066;Pedro Santos Moreira;Particular;+351 926 438 137;pedro.moreira12@exemplo.pt;WhatsApp;Automóvel;Lusitania;249,29;289,18;Semestral;13/02/2027;12/01/2018;1;0;
+AL-26000127;C0066;Pedro Santos Moreira;Particular;+351 926 438 137;pedro.moreira12@exemplo.pt;WhatsApp;Vida Crédito Habitação;Allianz;658,05;671,21;Semestral;29/12/2026;12/01/2018;0;0;
+AL-27000128;C0066;Pedro Santos Moreira;Particular;+351 926 438 137;pedro.moreira12@exemplo.pt;WhatsApp;Animais de Companhia;Allianz;106,52;109,72;Anual;27/01/2027;12/01/2018;0;0;
+AL-27000129;C0066;Pedro Santos Moreira;Particular;+351 926 438 137;pedro.moreira12@exemplo.pt;WhatsApp;Multirriscos Habitação;Allianz;129,77;133,66;Anual;03/01/2027;12/01/2018;0;0;
+ZU-27000130;C0067;Rita Gonçalves Martins;Particular;+351 912 943 650;rita.martins85@exemplo.pt;WhatsApp;Saúde;Zurich;1260,39;1310,81;Anual;24/03/2027;18/07/2019;1;0;Insatisfeito com a oficina convencionada
+AL-26000131;C0068;André Costa Coelho;Particular;+351 939 765 964;andre.coelho22@exemplo.pt;Email;Automóvel;Allianz;248,24;255,69;Mensal;04/12/2026;19/09/2022;0;0;Cliente prefere contacto à tarde
+LU-26000132;C0068;André Costa Coelho;Particular;+351 939 765 964;andre.coelho22@exemplo.pt;Email;Vida Crédito Habitação;Lusitania;676,84;690,38;Mensal;04/12/2026;19/09/2022;0;0;
+AT-26000133;C0068;André Costa Coelho;Particular;+351 939 765 964;andre.coelho22@exemplo.pt;Email;Multirriscos Habitação;Atlântida Seguros;458,39;485,89;Mensal;26/12/2026;19/09/2022;3;0;
+AL-26000134;C0068;André Costa Coelho;Particular;+351 939 765 964;andre.coelho22@exemplo.pt;Email;Animais de Companhia;Allianz;146,22;149,14;Anual;11/12/2026;19/09/2022;0;0;
+AL-26000135;C0069;Gráfica Lisboa Santos Unipessoal Lda.;Empresa;+351 919 117 305;geral@graficalisboa69.exemplo.pt;WhatsApp;Responsabilidade Civil;Allianz;500,21;530,22;Anual;15/11/2026;27/02/2016;0;0;Pagamento por débito direto
+GE-27000136;C0070;Isabel Costa Neves;Particular;+351 936 336 706;isabel.neves44@exemplo.pt;Email;Automóvel;Generali Tranquilidade;573,79;573,79;Trimestral;04/01/2027;21/08/2021;0;0;Trocou de carro em março
+AL-27000137;C0070;Isabel Costa Neves;Particular;+351 936 336 706;isabel.neves44@exemplo.pt;Email;Saúde;Allianz;380,80;437,92;Anual;13/06/2027;21/08/2021;0;0;
+AG-27000138;C0071;Luís Cardoso Cunha;Particular;+351 924 680 592;luis.cunha85@exemplo.pt;Email;Saúde;Ageas Seguros;603,94;682,45;Trimestral;16/02/2027;13/08/2015;2;0;Trocou de carro em março
+AG-27000139;C0071;Luís Cardoso Cunha;Particular;+351 924 680 592;luis.cunha85@exemplo.pt;Email;Automóvel;Ageas Seguros;467,59;509,67;Anual;28/03/2027;13/08/2015;0;0;
+AL-27000140;C0072;Pedro Teixeira Cardoso;Particular;+351 935 905 539;pedro.cardoso66@exemplo.pt;Telefone;Vida Crédito Habitação;Allianz;487,42;506,92;Anual;04/05/2027;21/05/2016;0;0;Perguntou se havia opções mais baratas
+AG-26000141;C0073;Sérgio Cruz Correia;Particular;+351 915 617 519;sergio.correia60@exemplo.pt;Email;Multirriscos Habitação;Ageas Seguros;162,42;165,67;Anual;04/12/2026;30/10/2012;0;0;Trocou de carro em março
+AG-27000142;C0073;Sérgio Cruz Correia;Particular;+351 915 617 519;sergio.correia60@exemplo.pt;Email;Automóvel;Ageas Seguros;682,92;819,50;Anual;17/02/2027;30/10/2012;1;0;
+AG-26000143;C0073;Sérgio Cruz Correia;Particular;+351 915 617 519;sergio.correia60@exemplo.pt;Email;Acidentes Pessoais;Ageas Seguros;213,13;217,39;Trimestral;20/12/2026;30/10/2012;0;0;
+AG-27000144;C0073;Sérgio Cruz Correia;Particular;+351 915 617 519;sergio.correia60@exemplo.pt;Email;Saúde;Ageas Seguros;325,66;361,48;Anual;11/05/2027;30/10/2012;0;0;
+ZU-27000145;C0074;Diogo Nunes Pinto;Particular;+351 916 211 180;diogo.pinto64@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;397,95;421,83;Anual;26/01/2027;12/10/2016;0;0;
+ZU-26000146;C0074;Diogo Nunes Pinto;Particular;+351 916 211 180;diogo.pinto64@exemplo.pt;WhatsApp;Automóvel;Zurich;606,22;691,09;Semestral;09/12/2026;12/10/2016;1;0;
+ZU-26000147;C0074;Diogo Nunes Pinto;Particular;+351 916 211 180;diogo.pinto64@exemplo.pt;WhatsApp;Animais de Companhia;Zurich;152,12;155,16;Mensal;22/12/2026;12/10/2016;0;1;
+ZU-27000148;C0074;Diogo Nunes Pinto;Particular;+351 916 211 180;diogo.pinto64@exemplo.pt;WhatsApp;Saúde;Zurich;746,61;798,87;Anual;31/01/2027;12/10/2016;0;0;
+LU-26000149;C0075;Tiago Santos Martins;Particular;+351 935 848 109;tiago.martins69@exemplo.pt;Email;Multirriscos Habitação;Lusitania;123,39;129,56;Semestral;12/12/2026;02/08/2021;3;0;
+LU-27000150;C0075;Tiago Santos Martins;Particular;+351 935 848 109;tiago.martins69@exemplo.pt;Email;Saúde;Lusitania;1347,66;1522,86;Anual;14/04/2027;02/08/2021;0;0;
+LU-27000151;C0076;Pedro Gonçalves Cardoso;Particular;+351 929 997 645;pedro.cardoso64@exemplo.pt;Email;Automóvel;Lusitania;433,26;454,92;Anual;12/01/2027;22/05/2022;0;0;Recomendou-nos a um amigo
+ZU-27000152;C0077;Talho Moderno Monteiro Lda.;Empresa;+351 929 966 135;geral@talhomoderno77.exemplo.pt;WhatsApp;Acidentes de Trabalho;Zurich;2189,36;2495,87;Semestral;05/02/2027;30/01/2015;1;0;
+ZU-27000153;C0077;Talho Moderno Monteiro Lda.;Empresa;+351 929 966 135;geral@talhomoderno77.exemplo.pt;WhatsApp;Responsabilidade Civil;Zurich;272,87;281,06;Semestral;18/01/2027;30/01/2015;2;0;
+GE-26000154;C0078;Sara Ferreira Moreira;Particular;+351 969 763 632;sara.moreira32@exemplo.pt;Telefone;Automóvel;Generali Tranquilidade;690,17;724,68;Anual;17/12/2026;09/10/2024;0;0;Perguntou se havia opções mais baratas
+CA-27000155;C0079;Raquel Cruz Teixeira;Particular;+351 930 100 875;raquel.teixeira41@exemplo.pt;WhatsApp;Automóvel;Caravela;479,04;637,12;Anual;20/01/2027;31/03/2025;2;0;Filho começou a conduzir este ano
+CA-27000156;C0079;Raquel Cruz Teixeira;Particular;+351 930 100 875;raquel.teixeira41@exemplo.pt;WhatsApp;Saúde;Caravela;851,37;910,97;Mensal;06/01/2027;31/03/2025;0;1;
+CA-27000157;C0079;Raquel Cruz Teixeira;Particular;+351 930 100 875;raquel.teixeira41@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;199,31;211,27;Mensal;10/04/2027;31/03/2025;1;0;
+UN-27000158;C0080;Paulo Lopes Silva;Particular;+351 965 454 216;paulo.silva9@exemplo.pt;Email;Automóvel;Una Seguros;771,10;979,30;Anual;02/02/2027;29/06/2014;2;0;Filho começou a conduzir este ano
+UN-26000159;C0080;Paulo Lopes Silva;Particular;+351 965 454 216;paulo.silva9@exemplo.pt;Email;Multirriscos Habitação;Una Seguros;181,18;190,24;Semestral;08/12/2026;29/06/2014;0;0;
+UN-27000160;C0081;Filipe Soares Marques;Particular;+351 918 546 397;filipe.marques60@exemplo.pt;WhatsApp;Automóvel;Una Seguros;568,01;596,41;Anual;28/01/2027;27/11/2015;0;0;Tem crédito habitação no Millennium
+UN-27000161;C0081;Filipe Soares Marques;Particular;+351 918 546 397;filipe.marques60@exemplo.pt;WhatsApp;Multirriscos Habitação;Una Seguros;280,18;280,18;Anual;10/02/2027;27/11/2015;3;0;
+UN-27000162;C0081;Filipe Soares Marques;Particular;+351 918 546 397;filipe.marques60@exemplo.pt;WhatsApp;Vida Crédito Habitação;Una Seguros;837,85;862,99;Semestral;06/01/2027;27/11/2015;0;0;
+UN-27000163;C0081;Filipe Soares Marques;Particular;+351 918 546 397;filipe.marques60@exemplo.pt;WhatsApp;Animais de Companhia;Una Seguros;139,11;143,28;Anual;06/06/2027;27/11/2015;0;0;
+AL-27000164;C0082;Hugo Gonçalves Ramos;Particular;+351 931 986 468;hugo.ramos84@exemplo.pt;Telefone;Automóvel;Allianz;230,07;223,17;Anual;26/02/2027;31/10/2022;0;0;Pediu para comparar com seguro online
+GE-27000165;C0083;Paulo Ferreira Sousa;Particular;+351 923 241 795;paulo.sousa13@exemplo.pt;WhatsApp;Automóvel;Generali Tranquilidade;723,78;810,63;Anual;21/03/2027;01/11/2016;1;0;Pagamento por débito direto
+GE-27000166;C0083;Paulo Ferreira Sousa;Particular;+351 923 241 795;paulo.sousa13@exemplo.pt;WhatsApp;Multirriscos Habitação;Generali Tranquilidade;314,25;323,68;Anual;08/06/2027;01/11/2016;0;0;
+UN-27000167;C0084;Bruno Neves Moreira;Particular;+351 913 999 994;bruno.moreira68@exemplo.pt;Telefone;Multirriscos Habitação;Una Seguros;298,51;298,51;Mensal;14/05/2027;09/03/2017;1;0;
+UN-26000168;C0084;Bruno Neves Moreira;Particular;+351 913 999 994;bruno.moreira68@exemplo.pt;Telefone;Automóvel;Una Seguros;337,20;434,99;Trimestral;09/12/2026;09/03/2017;2;0;
+UN-27000169;C0084;Bruno Neves Moreira;Particular;+351 913 999 994;bruno.moreira68@exemplo.pt;Telefone;Vida Crédito Habitação;Una Seguros;559,39;592,95;Semestral;20/02/2027;09/03/2017;0;0;
+ZU-27000170;C0085;Fernando Coelho Gomes;Particular;+351 937 133 761;fernando.gomes2@exemplo.pt;WhatsApp;Automóvel;Zurich;873,68;1240,63;Anual;27/03/2027;19/04/2017;3;0;Tem crédito habitação no Millennium
+UN-27000171;C0085;Fernando Coelho Gomes;Particular;+351 937 133 761;fernando.gomes2@exemplo.pt;WhatsApp;Saúde;Una Seguros;428,66;458,67;Mensal;22/03/2027;19/04/2017;0;0;
+UN-27000172;C0085;Fernando Coelho Gomes;Particular;+351 937 133 761;fernando.gomes2@exemplo.pt;WhatsApp;Acidentes Pessoais;Una Seguros;63,59;65,50;Anual;24/02/2027;19/04/2017;0;0;
+ZU-27000173;C0086;Tiago Nunes Carvalho;Particular;+351 932 324 690;tiago.carvalho85@exemplo.pt;WhatsApp;Automóvel;Zurich;303,65;340,09;Semestral;10/05/2027;23/04/2017;1;0;Tem crédito habitação no Millennium
+AG-27000174;C0086;Tiago Nunes Carvalho;Particular;+351 932 324 690;tiago.carvalho85@exemplo.pt;WhatsApp;Multirriscos Habitação;Ageas Seguros;466,66;494,66;Anual;14/03/2027;23/04/2017;0;0;
+UN-27000175;C0087;Isabel Pereira Sousa;Particular;+351 934 395 440;isabel.sousa58@exemplo.pt;WhatsApp;Saúde;Una Seguros;1112,77;1135,03;Anual;29/05/2027;22/01/2013;0;0;
+UN-27000176;C0087;Isabel Pereira Sousa;Particular;+351 934 395 440;isabel.sousa58@exemplo.pt;WhatsApp;Automóvel;Una Seguros;478,90;526,79;Anual;29/04/2027;22/01/2013;0;0;
+UN-27000177;C0087;Isabel Pereira Sousa;Particular;+351 934 395 440;isabel.sousa58@exemplo.pt;WhatsApp;Acidentes Pessoais;Una Seguros;200,15;190,14;Semestral;03/01/2027;22/01/2013;1;0;
+LU-26000178;C0088;Fernando Sousa Vieira;Particular;+351 963 500 347;fernando.vieira13@exemplo.pt;Email;Saúde;Lusitania;1160,12;1229,73;Mensal;12/12/2026;07/12/2015;1;0;
+CA-27000179;C0088;Fernando Sousa Vieira;Particular;+351 963 500 347;fernando.vieira13@exemplo.pt;Email;Vida Crédito Habitação;Caravela;735,19;764,60;Mensal;17/01/2027;07/12/2015;0;0;
+AG-27000180;C0089;Beatriz Pereira Mendes;Particular;+351 966 457 917;beatriz.mendes12@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;761,67;830,22;Mensal;14/03/2027;24/01/2015;1;1;Cliente prefere contacto à tarde
+AG-26000181;C0089;Beatriz Pereira Mendes;Particular;+351 966 457 917;beatriz.mendes12@exemplo.pt;WhatsApp;Vida Crédito Habitação;Ageas Seguros;475,06;489,31;Anual;29/11/2026;24/01/2015;0;0;
+LU-26000182;C0090;Susana Monteiro Neves;Particular;+351 930 244 253;susana.neves25@exemplo.pt;WhatsApp;Saúde;Lusitania;767,27;797,96;Anual;30/12/2026;25/01/2026;0;0;Recomendou-nos a um amigo
+GE-27000183;C0091;Carla Monteiro Vieira;Particular;+351 936 427 430;carla.vieira75@exemplo.pt;WhatsApp;Automóvel;Generali Tranquilidade;811,63;868,44;Trimestral;19/03/2027;29/01/2019;0;1;
+CA-26000184;C0091;Carla Monteiro Vieira;Particular;+351 936 427 430;carla.vieira75@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;223,36;223,36;Semestral;04/12/2026;29/01/2019;0;0;
+ZU-27000185;C0091;Carla Monteiro Vieira;Particular;+351 936 427 430;carla.vieira75@exemplo.pt;WhatsApp;Vida Crédito Habitação;Zurich;869,59;895,68;Anual;20/01/2027;29/01/2019;0;0;
+ZU-26000186;C0092;Bruno Vieira Soares;Particular;+351 965 434 951;bruno.soares73@exemplo.pt;WhatsApp;Acidentes Pessoais;Zurich;164,08;172,28;Semestral;26/12/2026;15/09/2016;0;0;Reclamou da demora no último sinistro
+GE-26000187;C0092;Bruno Vieira Soares;Particular;+351 965 434 951;bruno.soares73@exemplo.pt;WhatsApp;Multirriscos Habitação;Generali Tranquilidade;223,85;230,57;Anual;28/11/2026;15/09/2016;0;0;
+AL-27000188;C0093;Helena Cunha Teixeira;Particular;+351 963 553 217;helena.teixeira34@exemplo.pt;WhatsApp;Multirriscos Habitação;Allianz;255,21;255,21;Mensal;23/02/2027;17/04/2018;3;0;Muito satisfeito com o atendimento
+AL-27000189;C0093;Helena Cunha Teixeira;Particular;+351 963 553 217;helena.teixeira34@exemplo.pt;WhatsApp;Vida Crédito Habitação;Allianz;317,15;326,66;Anual;19/03/2027;17/04/2018;0;0;
+AL-26000190;C0094;Hugo Sousa Pereira;Particular;+351 933 671 567;hugo.pereira21@exemplo.pt;Email;Animais de Companhia;Allianz;204,84;204,84;Semestral;18/12/2026;06/06/2013;0;0;Comentou que o prémio subiu muito no ano passado
+CA-27000191;C0094;Hugo Sousa Pereira;Particular;+351 933 671 567;hugo.pereira21@exemplo.pt;Email;Vida Crédito Habitação;Caravela;792,18;815,95;Anual;03/03/2027;06/06/2013;0;0;
+AL-27000192;C0094;Hugo Sousa Pereira;Particular;+351 933 671 567;hugo.pereira21@exemplo.pt;Email;Multirriscos Habitação;Allianz;190,37;197,98;Trimestral;10/01/2027;06/06/2013;0;0;
+AL-27000193;C0094;Hugo Sousa Pereira;Particular;+351 933 671 567;hugo.pereira21@exemplo.pt;Email;Saúde;Allianz;723,37;795,71;Mensal;07/02/2027;06/06/2013;0;0;
+AG-27000194;C0095;Carla Vieira Ferreira;Particular;+351 912 384 810;carla.ferreira44@exemplo.pt;Email;Vida Crédito Habitação;Ageas Seguros;301,68;286,60;Anual;20/02/2027;29/08/2013;0;0;Comentou que o prémio subiu muito no ano passado
+AG-27000195;C0096;Rui Gonçalves Carvalho;Particular;+351 965 382 894;rui.carvalho8@exemplo.pt;Telefone;Automóvel;Ageas Seguros;736,41;758,50;Anual;18/01/2027;21/10/2013;0;0;
+AG-27000196;C0096;Rui Gonçalves Carvalho;Particular;+351 965 382 894;rui.carvalho8@exemplo.pt;Telefone;Vida Crédito Habitação;Ageas Seguros;550,73;556,24;Anual;29/03/2027;21/10/2013;0;0;
+AG-27000197;C0096;Rui Gonçalves Carvalho;Particular;+351 965 382 894;rui.carvalho8@exemplo.pt;Telefone;Multirriscos Habitação;Ageas Seguros;467,19;481,21;Anual;19/01/2027;21/10/2013;0;0;
+ZU-26000198;C0097;Ana Martins Neves;Particular;+351 966 627 678;ana.neves17@exemplo.pt;Email;Vida Crédito Habitação;Zurich;648,60;648,60;Anual;20/12/2026;30/08/2019;0;0;Trocou de carro em março
+ZU-27000199;C0097;Ana Martins Neves;Particular;+351 966 627 678;ana.neves17@exemplo.pt;Email;Acidentes Pessoais;Zurich;147,13;150,07;Mensal;05/04/2027;30/08/2019;0;0;
+AG-26000200;C0097;Ana Martins Neves;Particular;+351 966 627 678;ana.neves17@exemplo.pt;Email;Multirriscos Habitação;Ageas Seguros;129,66;133,55;Trimestral;30/11/2026;30/08/2019;3;1;
+CA-27000201;C0098;Gonçalo Neves Moreira;Particular;+351 933 201 518;goncalo.moreira62@exemplo.pt;Telefone;Vida Crédito Habitação;Caravela;534,79;550,83;Anual;06/01/2027;03/10/2023;1;0;Recebeu proposta de outra seguradora
+FI-27000202;C0098;Gonçalo Neves Moreira;Particular;+351 933 201 518;goncalo.moreira62@exemplo.pt;Telefone;Automóvel;Fidelidade;319,87;454,22;Semestral;22/03/2027;03/10/2023;3;0;
+AG-27000203;C0099;Talho Moderno Antunes Lda.;Empresa;+351 937 433 886;geral@talhomoderno99.exemplo.pt;Telefone;Acidentes de Trabalho;Ageas Seguros;2384,55;2384,55;Anual;21/02/2027;29/04/2020;0;0;
+AG-26000204;C0099;Talho Moderno Antunes Lda.;Empresa;+351 937 433 886;geral@talhomoderno99.exemplo.pt;Telefone;Responsabilidade Civil;Ageas Seguros;1110,28;1154,69;Anual;27/11/2026;29/04/2020;0;0;
+FI-27000205;C0100;Isabel Gomes Ribeiro;Particular;+351 935 494 647;isabel.ribeiro91@exemplo.pt;Email;Automóvel;Fidelidade;823,86;963,92;Mensal;13/04/2027;27/06/2018;1;2;
+AG-27000206;C0101;Cláudia Carvalho Vieira;Particular;+351 931 592 203;claudia.vieira7@exemplo.pt;Email;Multirriscos Habitação;Ageas Seguros;165,80;165,80;Mensal;10/03/2027;14/12/2022;1;0;
+CA-27000207;C0101;Cláudia Carvalho Vieira;Particular;+351 931 592 203;claudia.vieira7@exemplo.pt;Email;Automóvel;Caravela;351,52;369,10;Mensal;26/01/2027;14/12/2022;0;1;
+FI-27000208;C0101;Cláudia Carvalho Vieira;Particular;+351 931 592 203;claudia.vieira7@exemplo.pt;Email;Acidentes Pessoais;Fidelidade;109,34;109,34;Anual;09/06/2027;14/12/2022;0;0;
+AL-26000209;C0101;Cláudia Carvalho Vieira;Particular;+351 931 592 203;claudia.vieira7@exemplo.pt;Email;Vida Crédito Habitação;Allianz;758,62;758,62;Trimestral;29/11/2026;14/12/2022;0;0;
+AG-27000210;C0102;Susana Correia Mendes;Particular;+351 912 850 151;susana.mendes69@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;744,50;982,74;Trimestral;06/01/2027;20/11/2019;2;0;Trocou de carro em março
+AL-26000211;C0102;Susana Correia Mendes;Particular;+351 912 850 151;susana.mendes69@exemplo.pt;WhatsApp;Animais de Companhia;Allianz;242,94;257,52;Anual;24/12/2026;20/11/2019;0;0;
+AG-27000212;C0102;Susana Correia Mendes;Particular;+351 912 850 151;susana.mendes69@exemplo.pt;WhatsApp;Saúde;Ageas Seguros;996,06;1035,90;Anual;07/01/2027;20/11/2019;0;0;
+ZU-27000213;C0103;André Mendes Oliveira;Particular;+351 923 979 183;andre.oliveira19@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;246,00;253,38;Semestral;19/01/2027;19/03/2024;0;0;Recebeu proposta de outra seguradora
+CA-26000214;C0104;Ricardo Ferreira Rocha;Particular;+351 930 864 204;ricardo.rocha5@exemplo.pt;WhatsApp;Automóvel;Caravela;467,95;481,99;Anual;26/11/2026;17/09/2019;0;0;Pagamento por débito direto
+CA-26000215;C0105;Sérgio Cruz Marques;Particular;+351 916 644 708;sergio.marques35@exemplo.pt;Email;Automóvel;Caravela;775,33;775,33;Anual;27/12/2026;28/06/2014;0;0;
+AL-27000216;C0105;Sérgio Cruz Marques;Particular;+351 916 644 708;sergio.marques35@exemplo.pt;Email;Multirriscos Habitação;Allianz;262,10;272,58;Mensal;16/04/2027;28/06/2014;0;0;
+ZU-26000217;C0106;Teresa Ferreira Soares;Particular;+351 915 599 556;teresa.soares85@exemplo.pt;WhatsApp;Automóvel;Zurich;502,25;522,34;Trimestral;14/11/2026;18/02/2012;0;0;Pagamento por débito direto
+CA-27000218;C0107;Ricardo Santos Cruz;Particular;+351 911 776 517;ricardo.cruz55@exemplo.pt;Email;Saúde;Caravela;923,01;959,93;Anual;13/06/2027;19/08/2022;0;0;
+ZU-27000219;C0107;Ricardo Santos Cruz;Particular;+351 911 776 517;ricardo.cruz55@exemplo.pt;Email;Automóvel;Zurich;682,94;723,92;Mensal;01/04/2027;19/08/2022;0;0;
+ZU-27000220;C0107;Ricardo Santos Cruz;Particular;+351 911 776 517;ricardo.cruz55@exemplo.pt;Email;Multirriscos Habitação;Zurich;400,28;408,29;Anual;19/03/2027;19/08/2022;0;0;
+UN-26000221;C0108;João Coelho Ribeiro;Particular;+351 921 735 924;joao.ribeiro50@exemplo.pt;WhatsApp;Automóvel;Una Seguros;528,05;549,17;Anual;15/12/2026;01/03/2016;0;0;
+FI-26000222;C0109;Marta Cunha Soares;Particular;+351 911 744 380;marta.soares26@exemplo.pt;WhatsApp;Automóvel;Fidelidade;751,19;863,87;Mensal;11/12/2026;08/12/2024;1;1;
+FI-27000223;C0109;Marta Cunha Soares;Particular;+351 911 744 380;marta.soares26@exemplo.pt;WhatsApp;Saúde;Fidelidade;948,92;1072,28;Anual;06/01/2027;08/12/2024;0;0;
+FI-27000224;C0109;Marta Cunha Soares;Particular;+351 911 744 380;marta.soares26@exemplo.pt;WhatsApp;Vida Crédito Habitação;Fidelidade;849,11;866,09;Anual;25/03/2027;08/12/2024;0;0;
+FI-27000225;C0109;Marta Cunha Soares;Particular;+351 911 744 380;marta.soares26@exemplo.pt;WhatsApp;Multirriscos Habitação;Fidelidade;202,65;202,65;Mensal;07/04/2027;08/12/2024;0;0;
+CA-26000226;C0110;André Monteiro Teixeira;Particular;+351 928 509 376;andre.teixeira65@exemplo.pt;WhatsApp;Automóvel;Caravela;919,66;947,25;Anual;01/12/2026;17/05/2024;0;0;Reclamou da demora no último sinistro
+UN-27000227;C0111;Hugo Ramos Rocha;Particular;+351 964 934 543;hugo.rocha3@exemplo.pt;WhatsApp;Automóvel;Una Seguros;753,41;798,61;Mensal;24/03/2027;21/04/2018;0;0;Filho começou a conduzir este ano
+CA-27000228;C0111;Hugo Ramos Rocha;Particular;+351 964 934 543;hugo.rocha3@exemplo.pt;WhatsApp;Multirriscos Habitação;Caravela;222,06;235,38;Mensal;16/04/2027;21/04/2018;0;0;
+FI-27000229;C0112;Maria Gomes Ferreira;Particular;+351 932 573 248;maria.ferreira25@exemplo.pt;WhatsApp;Automóvel;Fidelidade;741,24;874,66;Trimestral;14/02/2027;12/09/2015;1;0;Recomendou-nos a um amigo
+FI-26000230;C0113;Beatriz Sousa Cruz;Particular;+351 914 334 102;beatriz.cruz61@exemplo.pt;Email;Multirriscos Habitação;Fidelidade;129,87;133,77;Mensal;09/12/2026;20/07/2024;3;0;Pagamento por débito direto
+FI-27000231;C0113;Beatriz Sousa Cruz;Particular;+351 914 334 102;beatriz.cruz61@exemplo.pt;Email;Animais de Companhia;Fidelidade;215,43;221,89;Semestral;16/04/2027;20/07/2024;0;0;
+FI-27000232;C0114;Filipe Marques Pinto;Particular;+351 969 629 506;filipe.pinto57@exemplo.pt;Email;Acidentes Pessoais;Fidelidade;64,98;67,58;Trimestral;21/05/2027;25/08/2023;0;0;
+AL-26000233;C0115;Raquel Pereira Cunha;Particular;+351 910 218 779;raquel.cunha26@exemplo.pt;Email;Automóvel;Allianz;402,18;434,35;Trimestral;22/11/2026;15/05/2022;0;0;
+AL-27000234;C0115;Raquel Pereira Cunha;Particular;+351 910 218 779;raquel.cunha26@exemplo.pt;Email;Animais de Companhia;Allianz;193,51;205,12;Anual;29/03/2027;15/05/2022;0;0;
+LU-26000235;C0116;Raquel Antunes Santos;Particular;+351 962 763 527;raquel.santos98@exemplo.pt;Email;Automóvel;Lusitania;679,65;672,85;Mensal;23/11/2026;13/11/2019;0;0;Pediu para comparar com seguro online
+AG-27000236;C0117;Construções Vale Moreira S.A.;Empresa;+351 931 351 156;geral@construcoesvale117.exemplo.pt;WhatsApp;Acidentes de Trabalho;Ageas Seguros;1795,64;1903,38;Anual;16/01/2027;26/03/2017;0;0;Muito satisfeito com o atendimento
+LU-26000237;C0118;Teresa Cunha Mendes;Particular;+351 960 233 816;teresa.mendes77@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;431,55;453,13;Mensal;06/12/2026;16/05/2015;0;0;Muito satisfeito com o atendimento
+AL-27000238;C0119;Rita Ferreira Pires;Particular;+351 918 677 891;rita.pires16@exemplo.pt;Email;Automóvel;Allianz;526,70;558,30;Mensal;30/01/2027;06/07/2017;0;0;Pagamento por débito direto
+ZU-27000239;C0119;Rita Ferreira Pires;Particular;+351 918 677 891;rita.pires16@exemplo.pt;Email;Multirriscos Habitação;Zurich;310,37;325,89;Trimestral;12/03/2027;06/07/2017;0;2;
+ZU-27000240;C0119;Rita Ferreira Pires;Particular;+351 918 677 891;rita.pires16@exemplo.pt;Email;Acidentes Pessoais;Zurich;141,83;150,34;Anual;11/01/2027;06/07/2017;0;0;
+LU-27000241;C0120;Bruno Rodrigues Ramos;Particular;+351 964 576 481;bruno.ramos10@exemplo.pt;Email;Acidentes Pessoais;Lusitania;178,10;187,00;Anual;22/03/2027;19/12/2017;0;0;
+LU-26000242;C0120;Bruno Rodrigues Ramos;Particular;+351 964 576 481;bruno.ramos10@exemplo.pt;Email;Saúde;Lusitania;971,51;1146,38;Semestral;16/12/2026;19/12/2017;1;0;
+UN-26000243;C0121;Talho Moderno Lopes Unipessoal Lda.;Empresa;+351 934 229 749;geral@talhomoderno121.exemplo.pt;Email;Responsabilidade Civil;Una Seguros;582,55;600,03;Trimestral;09/12/2026;31/01/2012;2;1;
+AG-26000244;C0121;Talho Moderno Lopes Unipessoal Lda.;Empresa;+351 934 229 749;geral@talhomoderno121.exemplo.pt;Email;Multirriscos Comercial;Ageas Seguros;1220,63;1257,25;Anual;14/11/2026;31/01/2012;2;0;
+UN-27000245;C0121;Talho Moderno Lopes Unipessoal Lda.;Empresa;+351 934 229 749;geral@talhomoderno121.exemplo.pt;Email;Frota Automóvel;Una Seguros;4411,54;4499,77;Mensal;25/01/2027;31/01/2012;0;0;
+CA-26000246;C0122;Catarina Ribeiro Ferreira;Particular;+351 930 338 680;catarina.ferreira99@exemplo.pt;Email;Automóvel;Caravela;309,58;321,96;Mensal;13/12/2026;21/11/2013;0;0;
+UN-27000247;C0122;Catarina Ribeiro Ferreira;Particular;+351 930 338 680;catarina.ferreira99@exemplo.pt;Email;Vida Crédito Habitação;Una Seguros;371,20;371,20;Anual;09/01/2027;21/11/2013;0;0;
+GE-26000248;C0123;Ricardo Gonçalves Correia;Particular;+351 926 321 164;ricardo.correia97@exemplo.pt;Telefone;Vida Crédito Habitação;Generali Tranquilidade;777,93;824,61;Mensal;27/11/2026;03/09/2023;0;0;
+ZU-27000249;C0124;Oficina Ribeiro Costa Lda.;Empresa;+351 969 938 980;geral@oficinaribeiro124.exemplo.pt;WhatsApp;Frota Automóvel;Zurich;2198,94;2462,81;Semestral;16/05/2027;26/10/2021;1;0;
+AL-27000250;C0124;Oficina Ribeiro Costa Lda.;Empresa;+351 969 938 980;geral@oficinaribeiro124.exemplo.pt;WhatsApp;Responsabilidade Civil;Allianz;602,64;626,75;Anual;05/02/2027;26/10/2021;0;0;
+LU-26000251;C0125;Mariana Reis Fernandes;Particular;+351 914 822 510;mariana.fernandes37@exemplo.pt;WhatsApp;Automóvel;Lusitania;528,92;772,22;Anual;27/12/2026;06/07/2021;3;0;
+GE-26000252;C0126;Maria Almeida Alves;Particular;+351 934 944 322;maria.alves57@exemplo.pt;WhatsApp;Automóvel;Generali Tranquilidade;620,69;633,10;Anual;25/12/2026;23/11/2020;0;0;
+GE-27000253;C0126;Maria Almeida Alves;Particular;+351 934 944 322;maria.alves57@exemplo.pt;WhatsApp;Multirriscos Habitação;Generali Tranquilidade;110,85;114,18;Mensal;07/03/2027;23/11/2020;0;0;
+LU-27000254;C0127;Gráfica Lisboa Teixeira S.A.;Empresa;+351 913 473 103;geral@graficalisboa127.exemplo.pt;Email;Frota Automóvel;Lusitania;5101,25;5713,40;Anual;03/02/2027;30/06/2017;1;0;Pagamento por débito direto
+ZU-27000255;C0128;Sérgio Pinto Moreira;Particular;+351 923 197 438;sergio.moreira25@exemplo.pt;WhatsApp;Saúde;Zurich;623,78;667,44;Mensal;11/05/2027;18/12/2023;2;0;
+UN-27000256;C0129;Pedro Silva Soares;Particular;+351 963 317 100;pedro.soares27@exemplo.pt;WhatsApp;Multirriscos Habitação;Una Seguros;211,94;224,66;Anual;28/01/2027;31/05/2015;1;0;
+LU-27000257;C0130;Hugo Moreira Ramos;Particular;+351 917 144 988;hugo.ramos12@exemplo.pt;Telefone;Acidentes Pessoais;Lusitania;179,43;179,43;Semestral;30/01/2027;11/01/2012;0;0;
+LU-26000258;C0130;Hugo Moreira Ramos;Particular;+351 917 144 988;hugo.ramos12@exemplo.pt;Telefone;Multirriscos Habitação;Lusitania;468,02;468,02;Mensal;12/12/2026;11/01/2012;1;0;
+LU-27000259;C0130;Hugo Moreira Ramos;Particular;+351 917 144 988;hugo.ramos12@exemplo.pt;Telefone;Automóvel;Lusitania;404,56;465,24;Anual;30/03/2027;11/01/2012;1;0;
+LU-27000260;C0131;Café Central Marques Lda.;Empresa;+351 910 291 543;geral@cafecentral131.exemplo.pt;Email;Responsabilidade Civil;Lusitania;1053,07;1053,07;Mensal;09/06/2027;02/03/2021;0;0;Recebeu proposta de outra seguradora
+UN-27000261;C0131;Café Central Marques Lda.;Empresa;+351 910 291 543;geral@cafecentral131.exemplo.pt;Email;Frota Automóvel;Una Seguros;7228,64;8312,94;Semestral;08/02/2027;02/03/2021;1;1;
+UN-27000262;C0132;Isabel Mendes Costa;Particular;+351 922 514 136;isabel.costa11@exemplo.pt;WhatsApp;Vida Crédito Habitação;Una Seguros;518,60;534,16;Anual;28/01/2027;29/02/2024;0;0;
+UN-27000263;C0132;Isabel Mendes Costa;Particular;+351 922 514 136;isabel.costa11@exemplo.pt;WhatsApp;Saúde;Una Seguros;509,07;534,52;Anual;28/02/2027;29/02/2024;0;0;
+UN-27000264;C0132;Isabel Mendes Costa;Particular;+351 922 514 136;isabel.costa11@exemplo.pt;WhatsApp;Automóvel;Una Seguros;813,50;894,85;Mensal;02/03/2027;29/02/2024;0;0;
+ZU-26000265;C0133;Paulo Cardoso Oliveira;Particular;+351 966 557 122;paulo.oliveira39@exemplo.pt;Telefone;Animais de Companhia;Zurich;183,17;190,50;Mensal;04/12/2026;01/03/2026;0;0;
+ZU-27000266;C0133;Paulo Cardoso Oliveira;Particular;+351 966 557 122;paulo.oliveira39@exemplo.pt;Telefone;Automóvel;Zurich;897,65;897,65;Anual;08/02/2027;01/03/2026;0;0;
+ZU-27000267;C0133;Paulo Cardoso Oliveira;Particular;+351 966 557 122;paulo.oliveira39@exemplo.pt;Telefone;Multirriscos Habitação;Zurich;332,76;346,07;Trimestral;31/05/2027;01/03/2026;0;0;
+AL-27000268;C0134;Filipe Soares Gonçalves;Particular;+351 938 748 415;filipe.goncalves27@exemplo.pt;WhatsApp;Automóvel;Allianz;372,40;398,47;Semestral;02/01/2027;16/12/2014;0;0;Pediu para comparar com seguro online
+LU-27000269;C0134;Filipe Soares Gonçalves;Particular;+351 938 748 415;filipe.goncalves27@exemplo.pt;WhatsApp;Multirriscos Habitação;Lusitania;248,05;248,05;Anual;22/01/2027;16/12/2014;0;0;
+LU-27000270;C0134;Filipe Soares Gonçalves;Particular;+351 938 748 415;filipe.goncalves27@exemplo.pt;WhatsApp;Saúde;Lusitania;345,44;355,80;Mensal;07/04/2027;16/12/2014;0;1;
+FI-26000271;C0135;André Mendes Vieira;Particular;+351 925 250 428;andre.vieira94@exemplo.pt;WhatsApp;Automóvel;Fidelidade;344,52;375,53;Semestral;29/11/2026;27/10/2020;0;1;
+ZU-27000272;C0135;André Mendes Vieira;Particular;+351 925 250 428;andre.vieira94@exemplo.pt;WhatsApp;Vida Crédito Habitação;Zurich;465,94;493,90;Mensal;30/03/2027;27/10/2020;0;0;
+UN-27000273;C0136;Helena Oliveira Simões;Particular;+351 933 855 603;helena.simoes99@exemplo.pt;WhatsApp;Acidentes Pessoais;Una Seguros;148,91;154,87;Anual;30/03/2027;21/03/2015;0;0;Muito satisfeito com o atendimento
+UN-27000274;C0136;Helena Oliveira Simões;Particular;+351 933 855 603;helena.simoes99@exemplo.pt;WhatsApp;Saúde;Una Seguros;363,60;429,05;Anual;13/02/2027;21/03/2015;1;0;
+LU-27000275;C0136;Helena Oliveira Simões;Particular;+351 933 855 603;helena.simoes99@exemplo.pt;WhatsApp;Automóvel;Lusitania;940,52;1025,17;Anual;16/01/2027;21/03/2015;0;0;
+UN-27000276;C0136;Helena Oliveira Simões;Particular;+351 933 855 603;helena.simoes99@exemplo.pt;WhatsApp;Multirriscos Habitação;Una Seguros;351,72;365,79;Mensal;23/01/2027;21/03/2015;0;0;
+FI-27000277;C0137;Susana Rodrigues Coelho;Particular;+351 921 671 790;susana.coelho13@exemplo.pt;Email;Vida Crédito Habitação;Fidelidade;624,35;624,35;Trimestral;20/05/2027;06/04/2014;0;1;
+FI-27000278;C0137;Susana Rodrigues Coelho;Particular;+351 921 671 790;susana.coelho13@exemplo.pt;Email;Automóvel;Fidelidade;715,06;715,06;Anual;07/04/2027;06/04/2014;0;0;
+LU-26000279;C0137;Susana Rodrigues Coelho;Particular;+351 921 671 790;susana.coelho13@exemplo.pt;Email;Multirriscos Habitação;Lusitania;172,22;177,39;Anual;19/12/2026;06/04/2014;0;0;
+GE-27000280;C0138;Carlos Correia Gomes;Particular;+351 925 373 226;carlos.gomes36@exemplo.pt;WhatsApp;Saúde;Generali Tranquilidade;1157,55;1250,15;Semestral;06/04/2027;07/03/2026;0;0;Cliente prefere contacto à tarde
+GE-27000281;C0138;Carlos Correia Gomes;Particular;+351 925 373 226;carlos.gomes36@exemplo.pt;WhatsApp;Acidentes Pessoais;Generali Tranquilidade;73,24;76,90;Mensal;06/01/2027;07/03/2026;0;0;
+FI-27000282;C0139;Filipe Cunha Martins;Particular;+351 917 804 438;filipe.martins86@exemplo.pt;WhatsApp;Automóvel;Fidelidade;850,36;807,84;Anual;29/05/2027;27/09/2017;0;0;Recomendou-nos a um amigo
+ZU-27000283;C0139;Filipe Cunha Martins;Particular;+351 917 804 438;filipe.martins86@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;222,28;231,17;Anual;04/04/2027;27/09/2017;1;0;
+FI-27000284;C0140;Inês Simões Mendes;Particular;+351 910 894 307;ines.mendes79@exemplo.pt;Telefone;Automóvel;Fidelidade;643,87;830,59;Anual;09/02/2027;17/02/2023;2;0;Pagamento por débito direto
+FI-27000285;C0140;Inês Simões Mendes;Particular;+351 910 894 307;ines.mendes79@exemplo.pt;Telefone;Saúde;Fidelidade;1371,78;1577,55;Anual;07/03/2027;17/02/2023;2;0;
+CA-27000286;C0141;Ana Teixeira Rocha;Particular;+351 914 672 907;ana.rocha23@exemplo.pt;Telefone;Multirriscos Habitação;Caravela;313,18;322,58;Anual;17/05/2027;15/06/2015;0;0;
+AG-26000287;C0142;Marta Simões Carvalho;Particular;+351 926 460 335;marta.carvalho75@exemplo.pt;WhatsApp;Multirriscos Habitação;Ageas Seguros;157,46;157,46;Semestral;14/12/2026;24/12/2020;0;1;Pagamento por débito direto
+LU-27000288;C0143;Cláudia Almeida Pereira;Particular;+351 937 309 488;claudia.pereira49@exemplo.pt;Email;Multirriscos Habitação;Lusitania;156,35;159,48;Trimestral;01/04/2027;09/01/2021;0;0;
+ZU-27000289;C0144;Helena Antunes Marques;Particular;+351 935 867 977;helena.marques56@exemplo.pt;WhatsApp;Multirriscos Habitação;Zurich;415,43;415,43;Anual;12/03/2027;03/01/2020;1;0;
+UN-27000290;C0144;Helena Antunes Marques;Particular;+351 935 867 977;helena.marques56@exemplo.pt;WhatsApp;Automóvel;Una Seguros;648,47;752,23;Trimestral;06/02/2027;03/01/2020;1;0;
+AG-27000291;C0145;Café Central Correia Lda.;Empresa;+351 913 902 957;geral@cafecentral145.exemplo.pt;Email;Acidentes de Trabalho;Ageas Seguros;871,15;906,00;Semestral;20/04/2027;05/09/2018;0;0;
+AG-26000292;C0145;Café Central Correia Lda.;Empresa;+351 913 902 957;geral@cafecentral145.exemplo.pt;Email;Frota Automóvel;Ageas Seguros;6597,82;7587,49;Mensal;21/12/2026;05/09/2018;1;0;
+AG-26000293;C0145;Café Central Correia Lda.;Empresa;+351 913 902 957;geral@cafecentral145.exemplo.pt;Email;Responsabilidade Civil;Ageas Seguros;476,09;504,66;Anual;20/12/2026;05/09/2018;0;0;
+AG-27000294;C0146;Susana Rodrigues Moreira;Particular;+351 917 464 945;susana.moreira43@exemplo.pt;WhatsApp;Automóvel;Ageas Seguros;501,36;501,36;Semestral;19/03/2027;19/10/2022;0;0;
+AG-26000295;C0146;Susana Rodrigues Moreira;Particular;+351 917 464 945;susana.moreira43@exemplo.pt;WhatsApp;Saúde;Ageas Seguros;626,15;751,38;Anual;30/11/2026;19/10/2022;0;0;
+AG-27000296;C0146;Susana Rodrigues Moreira;Particular;+351 917 464 945;susana.moreira43@exemplo.pt;WhatsApp;Acidentes Pessoais;Ageas Seguros;66,89;68,23;Mensal;01/01/2027;19/10/2022;0;0;
+FI-27000297;C0147;Sofia Soares Alves;Particular;+351 937 941 190;sofia.alves26@exemplo.pt;WhatsApp;Vida Crédito Habitação;Fidelidade;446,06;459,44;Mensal;29/03/2027;04/07/2022;0;0;
+FI-26000298;C0148;André Alves Moreira;Particular;+351 935 857 725;andre.moreira55@exemplo.pt;Telefone;Multirriscos Habitação;Fidelidade;138,71;138,71;Anual;15/12/2026;28/11/2022;3;0;
+FI-27000299;C0148;André Alves Moreira;Particular;+351 935 857 725;andre.moreira55@exemplo.pt;Telefone;Saúde;Fidelidade;518,32;539,05;Anual;18/02/2027;28/11/2022;0;0;
+UN-27000300;C0149;Oficina Ribeiro Nunes S.A.;Empresa;+351 939 826 306;geral@oficinaribeiro149.exemplo.pt;Telefone;Acidentes de Trabalho;Una Seguros;1615,98;1664,46;Mensal;07/01/2027;08/03/2025;0;0;Pagamento por débito direto
+FI-27000301;C0150;Beatriz Gomes Oliveira;Particular;+351 927 456 987;beatriz.oliveira20@exemplo.pt;WhatsApp;Saúde;Fidelidade;578,49;647,91;Anual;12/01/2027;27/04/2024;0;0;Insatisfeito com a oficina convencionada
+FI-27000302;C0150;Beatriz Gomes Oliveira;Particular;+351 927 456 987;beatriz.oliveira20@exemplo.pt;WhatsApp;Automóvel;Fidelidade;645,10;754,77;Mensal;02/05/2027;27/04/2024;1;0;

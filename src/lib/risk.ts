@@ -6,6 +6,14 @@ const DAY_MS = 24 * 60 * 60 * 1000;
  * Keywords in the advisor's notes that usually signal a client is
  * shopping around or unhappy. Matched case-insensitively.
  */
+/** Cancelled direct debits after which insurers usually only accept annual payment. */
+export const DD_CANCELLATION_LIMIT = 2;
+
+/** True when the client pays in instalments but will only be allowed to pay annually at renewal. */
+export function losesSplitPayment(policy: Policy): boolean {
+  return policy.directDebitCancellations >= DD_CANCELLATION_LIMIT && !/anual/i.test(policy.paymentFrequency);
+}
+
 const CHURN_SIGNALS: { pattern: RegExp; label: string }[] = [
   { pattern: /barat|preço|preco|caro/i, label: "Mencionou preço nas notas" },
   { pattern: /proposta|concorr|outra seguradora|online|comparar/i, label: "Está a comparar com a concorrência" },
@@ -40,6 +48,12 @@ export function scoreRenewal(policy: Policy, clientPolicyCount: number, today: D
 
   if (policy.claimsLast12Months >= 2) add(`${policy.claimsLast12Months} sinistros nos últimos 12 meses`, 15);
   else if (policy.claimsLast12Months === 1) add("1 sinistro nos últimos 12 meses", 5);
+
+  if (losesSplitPayment(policy)) {
+    add(`Perde o fracionamento (${policy.directDebitCancellations} débitos diretos cancelados): só pode pagar anual`, 20);
+  } else if (policy.directDebitCancellations === DD_CANCELLATION_LIMIT - 1 && !/anual/i.test(policy.paymentFrequency)) {
+    add("1 débito direto cancelado: mais um e perde o fracionamento", 5);
+  }
 
   if (clientPolicyCount === 1) add("Cliente só tem esta apólice consigo", 15);
   else if (clientPolicyCount >= 3) add(`Cliente fidelizado (${clientPolicyCount} apólices)`, -10);

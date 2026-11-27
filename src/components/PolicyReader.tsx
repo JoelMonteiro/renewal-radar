@@ -12,6 +12,7 @@ const DEMO_PDFS = [
 ];
 
 const SUGGESTED_QUESTIONS = [
+  "Em caso de acidente, o que fica coberto?",
   "O que NÃO está coberto?",
   "Qual é a franquia e quando se aplica?",
   "Tem cobertura de quebra isolada de vidros?",

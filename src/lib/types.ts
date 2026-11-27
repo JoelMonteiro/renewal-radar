@@ -17,6 +17,8 @@ export interface Policy {
   renewalDate: Date;
   clientSince: Date | null;
   claimsLast12Months: number;
+  /** Direct debits the client cancelled in the last 12 months (insurers usually drop split payments after 2). */
+  directDebitCancellations: number;
   notes: string;
 }
 

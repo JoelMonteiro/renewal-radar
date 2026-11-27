@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { postJson, timed } from "@/lib/client-api";
 import { formatDate, mailtoLink, whatsappLink } from "@/lib/format";
+import { losesSplitPayment } from "@/lib/risk";
 import type { Channel, Client, RenewalItem } from "@/lib/types";
 import { Button, cn, ErrorNote, LinkButton, Spinner } from "./ui";
 
@@ -57,6 +58,8 @@ export function MessageComposer({
           premiumChangePct: item.premiumChangePct,
           paymentFrequency: p.paymentFrequency,
           claimsLast12Months: p.claimsLast12Months,
+          directDebitCancellations: p.directDebitCancellations,
+          losesSplitPayment: losesSplitPayment(p),
           riskFactors: item.riskFactors.map((f) => f.label),
           notes: client.policies.map((x) => x.notes).filter(Boolean).join(" | "),
         },

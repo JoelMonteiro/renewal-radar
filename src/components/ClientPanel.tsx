@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { formatDate, formatDays, formatEur, formatPct } from "@/lib/format";
+import { DD_CANCELLATION_LIMIT, losesSplitPayment } from "@/lib/risk";
 import { STATUSES, STATUS_STYLES, type RenewalStatus } from "@/lib/status";
 import type { Client, RenewalItem } from "@/lib/types";
 import { MessageComposer } from "./MessageComposer";
@@ -37,6 +38,17 @@ export function ClientPanel({
     .filter((i) => i.policy.clientId === client.id)
     .sort((a, b) => a.daysToRenewal - b.daysToRenewal);
   const p = item.policy;
+  const splitLost = losesSplitPayment(p);
+  const oneMoreAndLost = !splitLost && p.directDebitCancellations === DD_CANCELLATION_LIMIT - 1 && !/anual/i.test(p.paymentFrequency);
+
+  // Client history across all of the client's policies
+  const since = client.policies
+    .map((x) => x.clientSince)
+    .filter((d): d is Date => d !== null)
+    .sort((a, b) => a.getTime() - b.getTime())[0];
+  const totalClaims = client.policies.reduce((s, x) => s + x.claimsLast12Months, 0);
+  const totalDdCancelled = client.policies.reduce((s, x) => s + x.directDebitCancellations, 0);
+  const notes = [...new Set(client.policies.map((x) => x.notes).filter(Boolean))];
 
   return (
     <div className="fixed inset-0 z-40 flex justify-end bg-slate-900/30" onClick={onClose}>
@@ -57,6 +69,21 @@ export function ClientPanel({
         </header>
 
         <div className="space-y-6 p-4 sm:p-6">
+          {splitLost && (
+            <div className="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-900">
+              <p className="font-semibold">💳 Atenção ao pagamento: este cliente vai perder o fracionamento</p>
+              <p className="mt-1">
+                Cancelou {p.directDebitCancellations} débitos diretos nos últimos 12 meses. Hoje paga em regime{" "}
+                <strong>{p.paymentFrequency.toLowerCase()}</strong>, mas na renovação de {formatDate(p.renewalDate)} só poderá pagar{" "}
+                <strong>anualmente: {formatEur(p.renewalPremium)} de uma vez</strong>. Avise-o antes, para não ser surpreendido.
+              </p>
+            </div>
+          )}
+          {oneMoreAndLost && (
+            <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+              💳 1 débito direto cancelado nos últimos 12 meses: se cancelar mais um, perde o pagamento {p.paymentFrequency.toLowerCase()}.
+            </div>
+          )}
           <section className="rounded-xl border border-slate-200 bg-white p-3">
             <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">
               Estado desta renovação · {p.branch}
@@ -102,6 +129,22 @@ export function ClientPanel({
             </div>
           </section>
 
+          <section className="rounded-xl border border-slate-200 bg-white p-4">
+            <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide text-slate-500">Histórico do cliente</h3>
+            <dl className="grid grid-cols-2 gap-x-4 gap-y-1 text-sm sm:grid-cols-4">
+              <div><dt className="text-xs text-slate-500">Cliente desde</dt><dd className="font-medium">{since ? formatDate(since) : "—"}</dd></div>
+              <div><dt className="text-xs text-slate-500">Apólices</dt><dd className="font-medium">{client.policies.length}</dd></div>
+              <div><dt className="text-xs text-slate-500">Sinistros 12M</dt><dd className="font-medium">{totalClaims}</dd></div>
+              <div>
+                <dt className="text-xs text-slate-500">Débitos diretos cancelados 12M</dt>
+                <dd className={cn("font-medium", totalDdCancelled >= DD_CANCELLATION_LIMIT && "text-red-700")}>{totalDdCancelled}</dd>
+              </div>
+            </dl>
+            {notes.length > 0 && (
+              <p className="mt-3 rounded-lg bg-amber-50 p-2 text-xs text-amber-900">📝 {notes.join(" · ")}</p>
+            )}
+          </section>
+
           <section className="grid gap-4 sm:grid-cols-2">
             <div className="rounded-xl border border-slate-200 bg-white p-4">
               <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide text-slate-500">Esta renovação</h3>
@@ -117,12 +160,11 @@ export function ClientPanel({
                 </div>
                 <div className="flex justify-between"><dt>Fracionamento</dt><dd>{p.paymentFrequency || "—"}</dd></div>
                 <div className="flex justify-between"><dt>Sinistros 12M</dt><dd>{p.claimsLast12Months}</dd></div>
+                <div className="flex justify-between">
+                  <dt>Débitos diretos cancelados 12M</dt>
+                  <dd className={splitLost ? "font-semibold text-red-700" : undefined}>{p.directDebitCancellations}</dd>
+                </div>
               </dl>
-              {client.policies.some((x) => x.notes) && (
-                <p className="mt-3 rounded-lg bg-amber-50 p-2 text-xs text-amber-900">
-                  📝 {client.policies.map((x) => x.notes).filter(Boolean).join(" · ")}
-                </p>
-              )}
             </div>
 
             <div className="rounded-xl border border-slate-200 bg-white p-4">

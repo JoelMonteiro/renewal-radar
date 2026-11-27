@@ -21,6 +21,10 @@ const HEADER_ALIASES: Record<Field, string[]> = {
   renewalDate: ["datarenovacao", "renovacao", "vencimento", "renewaldate"],
   clientSince: ["clientedesde", "datainicio", "clientsince"],
   claimsLast12Months: ["sinistros12m", "sinistros", "claims", "claimslast12months"],
+  directDebitCancellations: [
+    "debitosdiretoscancelados12m", "debitosdiretoscancelados", "debitoscancelados", "ddcancelados",
+    "directdebitcancellations",
+  ],
   notes: ["notas", "observacoes", "obs", "notes"],
 };
 
@@ -123,6 +127,7 @@ function rowsToPolicies(rows: unknown[][]): Policy[] {
       renewalDate,
       clientSince: toDate(get(row, "clientSince")),
       claimsLast12Months: Math.round(toNumber(get(row, "claimsLast12Months"))),
+      directDebitCancellations: Math.round(toNumber(get(row, "directDebitCancellations"))),
       notes: String(get(row, "notes") ?? ""),
     });
   });

@@ -1,3 +1,4 @@
+import { connection } from "next/server";
 import { checkAccess, errorResponse, getClient, MODEL } from "@/lib/ai";
 
 /**
@@ -6,6 +7,7 @@ import { checkAccess, errorResponse, getClient, MODEL } from "@/lib/ai";
  * Usage: /api/health?code=<ACCESS_CODE>
  */
 export async function GET(req: Request) {
+  await connection(); // always run at request time (never prerendered)
   try {
     const url = new URL(req.url);
     const headers = new Headers(req.headers);

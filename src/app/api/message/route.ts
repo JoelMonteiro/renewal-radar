@@ -16,6 +16,8 @@ interface MessageRequest {
     premiumChangePct: number;
     paymentFrequency: string;
     claimsLast12Months: number;
+    directDebitCancellations: number;
+    losesSplitPayment: boolean;
     riskFactors: string[];
     notes: string;
   };
@@ -32,6 +34,7 @@ Regras:
 - Se o cliente mostrou sinais de insatisfação (notas), reconhece-o sem citar as notas internas literalmente.
 - Termina com um próximo passo concreto (ex.: "posso ligar-lhe na quinta à tarde?").
 - WhatsApp: curto (máx. ~90 palavras), sem assunto, 1 emoji no máximo. Email: assunto + corpo até ~160 palavras. Telefone: um guião curto em tópicos para a chamada.
+- Se o cliente vai perder o pagamento fracionado (débitos diretos cancelados), avisa-o com clareza e tato, ANTES da renovação: explica que na renovação só poderá pagar anualmente e o valor total, sem tom de acusação, e oferece-te para ajudar a planear (ex.: falar antes da data). Este aviso é prioritário face à venda cruzada.
 - Menciona no máximo UMA oportunidade de venda cruzada, só se fizer sentido e de forma leve.
 - Assina com o nome do mediador.`;
 
@@ -47,6 +50,11 @@ export async function POST(req: Request) {
       `Apólice a renovar: ${r.branch} na ${r.insurer}, renova a ${r.renewalDate}.`,
       `Prémio atual: ${r.currentPremium.toFixed(2)} €; prémio de renovação: ${r.renewalPremium.toFixed(2)} € (${r.premiumChangePct > 0 ? "+" : ""}${r.premiumChangePct}%). Fracionamento: ${r.paymentFrequency || "n/d"}.`,
       `Sinistros nos últimos 12 meses: ${r.claimsLast12Months}.`,
+      `Débitos diretos cancelados nos últimos 12 meses: ${r.directDebitCancellations ?? 0}.${
+        r.losesSplitPayment
+          ? ` CONSEQUÊNCIA: na renovação o cliente perde o pagamento fracionado e só poderá pagar anualmente (${r.renewalPremium.toFixed(2)} € de uma vez).`
+          : ""
+      }`,
       `Fatores de risco de saída identificados: ${r.riskFactors.length ? r.riskFactors.join("; ") : "nenhum"}.`,
       `Notas internas do mediador (não citar literalmente): ${r.notes || "sem notas"}.`,
       `Outras apólices do cliente: ${body.otherPolicies.length ? body.otherPolicies.join("; ") : "nenhuma"}.`,
