@@ -12,6 +12,10 @@ import { Button, Card, cn, ErrorNote, RiskBadge, Spinner } from "./ui";
 
 type Window = 30 | 60 | 90 | 365;
 type Tab = "radar" | "reader";
+/** Demo file name and the demo client that shows every feature (risk, payment alert, demo policy PDFs). */
+const DEMO_FILE = "sample-portfolio.xlsx";
+const DEMO_SHOWCASE_CLIENT = "Isabel Cunha Coelho";
+
 type StatusFilter = "Pendentes" | "Todos" | RenewalStatus;
 
 /**
@@ -50,6 +54,7 @@ export function RadarApp() {
   const [tab, setTab] = useState<Tab>("radar");
   const [policies, setPolicies] = useState<Policy[] | null>(null);
   const [sourceName, setSourceName] = useState("");
+  const [demoHintHidden, setDemoHintHidden] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -77,6 +82,7 @@ export function RadarApp() {
       setToday(startOfDay(new Date()));
       setPolicies(imported);
       setSourceName(name);
+      setDemoHintHidden(false);
       setSelected(null);
     } catch (err) {
       setError((err as Error).message);
@@ -136,6 +142,11 @@ export function RadarApp() {
       retention: renewed + lost > 0 ? Math.round((renewed / (renewed + lost)) * 100) : null,
     };
   }, [inWindow, renewals, manualMin, appMin, getStatus]);
+
+  const showcase =
+    sourceName === DEMO_FILE && !demoHintHidden
+      ? renewals.find((r) => r.policy.clientName === DEMO_SHOWCASE_CLIENT)
+      : undefined;
 
   const selectedItem = selected ? renewals.find((r) => r.policy.policyNumber === selected) : undefined;
   const selectedClient = selectedItem ? clients.get(selectedItem.policy.clientId) : undefined;
@@ -234,6 +245,25 @@ export function RadarApp() {
                   </div>
                 </div>
                 <ErrorNote message={error} />
+
+                {showcase && (
+                  <div className="flex flex-col gap-3 rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm text-teal-950 sm:flex-row sm:items-center sm:justify-between">
+                    <p>
+                      💡 <strong>Primeira vez?</strong> Comece pela <strong>{DEMO_SHOWCASE_CLIENT}</strong>: risco máximo explicado,
+                      alerta de pagamento e apólices de demonstração para testar o leitor.
+                    </p>
+                    <div className="flex shrink-0 items-center gap-2">
+                      <Button onClick={() => setSelected(showcase.policy.policyNumber)}>Abrir a Isabel</Button>
+                      <button
+                        onClick={() => setDemoHintHidden(true)}
+                        className="rounded-lg p-2 text-teal-800 hover:bg-teal-100"
+                        aria-label="Fechar sugestão"
+                      >
+                        ✕
+                      </button>
+                    </div>
+                  </div>
+                )}
 
                 <section className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
                   <Card>

@@ -23,6 +23,7 @@ Every month, advisors spend hours preparing renewals: finding which policies ren
 - [Demo data](#demo-data)
 - [Privacy and security](#privacy-and-security)
 - [Advisor feedback](#advisor-feedback)
+- [Hackathon documents](#hackathon-documents)
 - [Authors](#authors)
 - [License](#license)
 
@@ -239,6 +240,13 @@ All demo data is **fictional**:
 ## Advisor feedback
 
 The prototype was shown to a practising insurance advisor (quoted anonymously, with permission). The interview confirmed the problem: renewals take *"muito"* time, churn signals are complaints and premium increases, and renewal contacts happen by phone and, more and more, WhatsApp. After the demo she said she would use it (*"acho que pouparia algum tempo"*) and suggested a **client payment history**, because advisors only find out at renewal that a client lost the right to pay in instalments. This became the payment alert and the client history section.
+
+## Hackathon documents
+
+Written in European Portuguese, for the FRANK Hackathon submission:
+
+- [`docs/report.md`](docs/report.md): report — the problem, the advisor interview, the solution, how it works, the before/after measurement and next steps.
+- [`docs/video-script.md`](docs/video-script.md): script for the 2-minute demo video.
 
 ---
 
