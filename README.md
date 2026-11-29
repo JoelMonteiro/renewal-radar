@@ -239,7 +239,7 @@ All demo data is **fictional**:
 
 ## Advisor feedback
 
-The prototype was shown to a practising insurance advisor (quoted anonymously, with permission). The interview confirmed the problem: renewals take *"muito"* time, churn signals are complaints and premium increases, and renewal contacts happen by phone and, more and more, WhatsApp. After the demo she said she would use it (*"acho que pouparia algum tempo"*) and suggested a **client payment history**, because advisors only find out at renewal that a client lost the right to pay in instalments. This became the payment alert and the client history section.
+The prototype was shown to a practising insurance advisor (quoted anonymously, with permission). The interview confirmed the problem: renewals take *"muito"* time, churn signals are complaints and premium increases, and renewal contacts happen by phone and, more and more, WhatsApp. She estimated about 10 minutes per renewal done by hand. After the demo she said she would use it (*"acho que me facilitava a vida e acabava por poupar algum tempo"*) and suggested a **client payment history**, because advisors only find out at renewal that a client lost the right to pay in instalments. This became the payment alert and the client history section.
 
 ## Hackathon documents
 

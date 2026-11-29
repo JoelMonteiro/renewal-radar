@@ -6,7 +6,7 @@ FRANK Hackathon, Winter 2026 · Desafio AI Business Analyst · 29/11/2026 · Joe
 
 ## Resumo
 
-O Radar de Renovações reduz a preparação de uma renovação de cerca de 5 minutos para menos de 1 minuto, numa medição feita pelo autor. É uma aplicação web para mediadores de seguros que identifica as renovações em risco, explica porquê, escreve a mensagem para o cliente e lê as apólices.
+O Radar de Renovações reduz a preparação de uma renovação de cerca de 10 minutos, segundo a estimativa de uma mediadora, para uns meros segundos com a app. É uma aplicação web para mediadores de seguros que identifica as renovações em risco, explica porquê, escreve a mensagem para o cliente e lê as apólices.
 
 Uma mediadora em atividade validou o problema (as renovações levam "muito" tempo) e disse que usaria a ferramenta. A sugestão dela, um histórico de pagamentos do cliente, foi implementada antes da entrega.
 
@@ -19,7 +19,7 @@ O desafio AI Business Analyst pede uma ferramenta de IA que faça, ou quase, uma
 | Uma tarefa que ocupa a semana do mediador | Preparar as renovações do mês e responder a dúvidas sobre apólices. |
 | Usar qualquer ferramenta de IA | Claude (Anthropic) dentro da app, para mensagens e leitura de apólices; Claude também como assistente de programação. |
 | Funcionar numa demonstração ao vivo | App publicada em [renewal-radar-chi.vercel.app](https://renewal-radar-chi.vercel.app/), com carteira e apólices de demonstração. |
-| Mostrar o antes e o depois | Cerca de 5 minutos à mão contra menos de 1 minuto com a app, por renovação (ver "Antes e depois"). |
+| Mostrar o antes e o depois | Cerca de 10 minutos por processo à mão (estimativa da mediadora) contra uns meros segundos com a app (ver "Antes e depois"). |
 | Perceber o problema do mediador | Entrevista com uma mediadora em atividade; a sugestão dela foi implementada. |
 | Ser realmente usada | A mediadora disse que a usaria; a app funciona como lista de tarefas diária e no telemóvel. |
 
@@ -45,11 +45,11 @@ A conversa confirmou o problema e acrescentou uma funcionalidade que não estava
 | Pergunta | Resposta (resumo) | O que significou para a app |
 | --- | --- | --- |
 | Como preparam as renovações do mês? | Com o software que a agência usa. | A app importa a exportação desse software em Excel ou CSV. |
-| Quanto tempo leva? | "Muito!" | Confirma o problema e justifica medir o antes e depois. |
+| Quanto tempo leva? | "Muito!" | Por alto, cerca de 10 minutos por processo. Confirma o problema e dá o tempo "antes". |
 | Como sabem que um cliente está prestes a sair? | Reclamações, aumento do prémio, até a cara e o tom de voz da pessoa. | Prémio e reclamações já eram sinais do risco. O tom de voz fica registado nas notas do mediador. |
 | Que perguntas fazem sobre apólices? | O que está coberto, com exemplos concretos; no automóvel, acidentes e quebra de vidros. | Nova pergunta sugerida no leitor: "Em caso de acidente, o que fica coberto?". |
 | Como contactam os clientes na renovação? | Chamada e, cada vez mais, WhatsApp. | A app gera mensagem de WhatsApp e guião de chamada. |
-| Usaria isto? | "Acho que pouparia algum tempo." | Validação do valor da ferramenta. |
+| Usaria isto? | "Acho que me facilitava a vida e acabava por poupar algum tempo." | Validação do valor da ferramenta. |
 | Acrescentava, alterava ou removia algo? | Histórico do cliente: quem cancela o débito direto duas vezes deixa de poder pagar fracionado, e o mediador só o descobre na renovação. | Novo alerta de pagamento e secção "Histórico do cliente" (ver abaixo). |
 
 **O que mudou no produto:** a sugestão do histórico de pagamentos foi implementada no dia seguinte. A carteira passou a ter a coluna "Débitos Diretos Cancelados 12M". Com dois ou mais cancelamentos, a ficha do cliente mostra um alerta com o valor a pagar de uma só vez, o risco sobe 20 pontos e a mensagem gerada avisa o cliente antes da renovação.
@@ -117,16 +117,16 @@ O risco é calculado por regras simples e visíveis, sem IA, para o mediador per
 
 ## Antes e depois
 
-Preparar uma renovação passou de cerca de 5 minutos à mão para menos de 1 minuto com a app, mais de 80% menos tempo. A tarefa medida foi: decidir se o cliente estava em risco, responder a uma pergunta sobre a apólice e escrever a mensagem de WhatsApp.
+Preparar uma renovação passa de cerca de 10 minutos à mão para uns meros segundos com a app, mais de 90% menos tempo. A tarefa medida foi: decidir se o cliente estava em risco, responder a uma pergunta sobre a apólice e escrever a mensagem de WhatsApp.
 
 | | À mão | Com a app |
 | --- | --- | --- |
-| Tempo por renovação | cerca de 5 min | menos de 1 min |
+| Tempo por renovação | cerca de 10 min | uns segundos |
 | Qualidade da mensagem | escrita à pressa, "não ficou muito boa" | personalizada, com os dados do cliente |
 
 **Ressalvas da medição:**
 
-- Foi feita pelo autor, não por um mediador profissional. Os tempos reais podem ser diferentes.
+- A mediadora contactada não soube precisar o tempo: deu um valor por alto, de cerca de 10 minutos por processo. Na medição feita pelo autor, o processo à mão levou cerca de 5 minutos. A medição com a app foi feita pelo autor, não por um mediador profissional. Os tempos reais podem ser diferentes.
 - O autor sabia o que procurava e usou um Excel pequeno, o que favorece o tempo à mão. Numa carteira real, com o software da agência, o tempo à mão tende a ser maior.
 - Os valores que a app mostra por defeito no painel (12 minutos à mão, 2 minutos com a app, por renovação) são pressupostos teóricos. O mediador pode alterá-los no ecrã com os seus próprios números.
 
