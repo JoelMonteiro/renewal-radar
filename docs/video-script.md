@@ -32,6 +32,8 @@ Sete cenas, cerca de 300 palavras de narração: dá 2 minutos a um ritmo calmo.
 | 1:40–1:52 | Voltar ao radar e mostrar o cartão "Tempo poupado". Legenda no ecrã: "Antes: cerca de 10 min. Depois: uns segundos." | A mediadora estima que preparar uma renovação lhe leva, por alto, uns dez minutos. Com o Radar, o mesmo processo fica feito em uns meros segundos. |
 | 1:52–2:05 | Ecrã final: nome da app, link e "Joel Monteiro". | Depois de ver a demonstração, a mediadora disse: acho que me facilitava a vida e acabava por poupar algum tempo. Radar de Renovações: quem renova, quem está em risco e o que dizer a cada cliente. |
 
+**Cena extra 2B (logo a seguir à cena 2, cerca de 4 segundos):** gravação rápida do ecrã do telemóvel com a app aberta, a deslizar pelos cartões das renovações. Narração: "E, como o mediador nem sempre está ao computador, o Radar também funciona no telemóvel."
+
 Antes de gravar a cena das 1:15, confirma no ecrã o que a comparação mostra: a resposta da IA pode variar ligeiramente de uma vez para a outra.
 
 ## Gravação e montagem
